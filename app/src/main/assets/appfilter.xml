@@ -9,13 +9,13 @@
     <iconback img="iconback_6"/>
     <iconmask img="iconmask"/>
     <iconupon img="iconupon"/>
-    <item component="ComponentInfo{com.android.dialer/com.android.dialer.MainActivity}" drawable="phone"/>
+    <item component="ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}" drawable="phone"/>
     <item component="com.android.dialer" drawable="phone"/>
     <item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.MainActivity}" drawable="phone"/>
     <item component="com.google.android.dialer" drawable="phone"/>
-    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.MainActivity}" drawable="messages"/>
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="messages"/>
     <item component="com.google.android.apps.messaging" drawable="messages"/>
-    <item component="ComponentInfo{com.android.messaging/com.android.messaging.MainActivity}" drawable="messages"/>
+    <item component="ComponentInfo{com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity}" drawable="messages"/>
     <item component="com.android.messaging" drawable="messages"/>
     <item component="ComponentInfo{com.android.camera2/com.android.camera2.MainActivity}" drawable="camera"/>
     <item component="com.android.camera2" drawable="camera"/>
@@ -23,324 +23,158 @@
     <item component="org.lineageos.aperture" drawable="camera"/>
     <item component="ComponentInfo{com.google.android.GoogleCamera/com.google.android.GoogleCamera.MainActivity}" drawable="camera"/>
     <item component="com.google.android.GoogleCamera" drawable="camera"/>
-    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.MainActivity}" drawable="gallery"/>
+    <item component="ComponentInfo{me.fukia.yaoyoro.aperture/org.lineageos.aperture.CameraLauncher}" drawable="camera"/>
+    <item component="me.fukia.yaoyoro.aperture" drawable="camera"/>
+    <item component="ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}" drawable="gallery"/>
     <item component="com.google.android.apps.photos" drawable="gallery"/>
     <item component="ComponentInfo{com.android.gallery3d/com.android.gallery3d.MainActivity}" drawable="gallery"/>
     <item component="com.android.gallery3d" drawable="gallery"/>
+    <item component="ComponentInfo{me.fukia.yaoyoro.glimpse/org.lineageos.glimpse.MainActivity}" drawable="gallery"/>
+    <item component="me.fukia.yaoyoro.glimpse" drawable="gallery"/>
     <item component="ComponentInfo{com.google.android.deskclock/com.google.android.deskclock.MainActivity}" drawable="clock"/>
     <item component="com.google.android.deskclock" drawable="clock"/>
-    <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.MainActivity}" drawable="clock"/>
+    <item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="clock"/>
     <item component="com.android.deskclock" drawable="clock"/>
-    <item component="ComponentInfo{com.google.android.calendar/com.google.android.calendar.MainActivity}" drawable="calendar"/>
+    <item component="ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar"/>
     <item component="com.google.android.calendar" drawable="calendar"/>
     <item component="ComponentInfo{com.android.calendar/com.android.calendar.MainActivity}" drawable="calendar"/>
     <item component="com.android.calendar" drawable="calendar"/>
+    <item component="ComponentInfo{org.lineageos.etar/com.android.calendar.AllInOneActivity}" drawable="calendar"/>
+    <item component="org.lineageos.etar" drawable="calendar"/>
     <item component="ComponentInfo{com.google.android.contacts/com.google.android.contacts.MainActivity}" drawable="contacts"/>
     <item component="com.google.android.contacts" drawable="contacts"/>
-    <item component="ComponentInfo{com.android.contacts/com.android.contacts.MainActivity}" drawable="contacts"/>
+    <item component="ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}" drawable="contacts"/>
     <item component="com.android.contacts" drawable="contacts"/>
     <item component="ComponentInfo{com.google.android.calculator/com.google.android.calculator.MainActivity}" drawable="calculator"/>
     <item component="com.google.android.calculator" drawable="calculator"/>
-    <item component="ComponentInfo{com.android.calculator2/com.android.calculator2.MainActivity}" drawable="calculator"/>
+    <item component="ComponentInfo{com.android.calculator2/com.android.calculator2.Calculator}" drawable="calculator"/>
     <item component="com.android.calculator2" drawable="calculator"/>
-    <item component="ComponentInfo{com.android.settings/com.android.settings.MainActivity}" drawable="settings"/>
+    <item component="ComponentInfo{com.android.settings/com.android.settings.Settings}" drawable="settings"/>
     <item component="com.android.settings" drawable="settings"/>
-    <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.MainActivity}" drawable="files"/>
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}" drawable="files"/>
     <item component="com.google.android.apps.nbu.files" drawable="files"/>
-    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.MainActivity}" drawable="files"/>
+    <item component="ComponentInfo{com.android.documentsui/com.android.documentsui.LauncherActivity}" drawable="files"/>
     <item component="com.android.documentsui" drawable="files"/>
-    <item component="ComponentInfo{com.android.browser/com.android.browser.MainActivity}" drawable="browser"/>
-    <item component="com.android.browser" drawable="browser"/>
-    <item component="ComponentInfo{com.android.email/com.android.email.MainActivity}" drawable="email"/>
-    <item component="com.android.email" drawable="email"/>
-    <item component="ComponentInfo{com.arbdevai.slauncher/com.arbdevai.slauncher.MainActivity}" drawable="slauncher"/>
-    <item component="com.arbdevai.slauncher" drawable="slauncher"/>
     <item component="ComponentInfo{com.arbdevai.devmcp/com.arbdevai.devmcp.MainActivity}" drawable="devmcp"/>
     <item component="com.arbdevai.devmcp" drawable="devmcp"/>
     <item component="ComponentInfo{com.arbdevai.webclone/com.arbdevai.webclone.MainActivity}" drawable="sclone"/>
     <item component="com.arbdevai.webclone" drawable="sclone"/>
+    <item component="ComponentInfo{com.arbdevai.webclone.gecko/com.arbdevai.webclone.MainActivity}" drawable="sclone"/>
+    <item component="com.arbdevai.webclone.gecko" drawable="sclone"/>
     <item component="ComponentInfo{com.arbdevai.sstiker/com.arbdevai.sstiker.MainActivity}" drawable="sstiker"/>
     <item component="com.arbdevai.sstiker" drawable="sstiker"/>
     <item component="ComponentInfo{com.arbdevai.drxtool/com.arbdevai.drxtool.MainActivity}" drawable="drxtool"/>
     <item component="com.arbdevai.drxtool" drawable="drxtool"/>
-    <item component="ComponentInfo{com.arbdevai.nasavoucher/com.arbdevai.nasavoucher.MainActivity}" drawable="nasavoucher"/>
-    <item component="com.arbdevai.nasavoucher" drawable="nasavoucher"/>
     <item component="ComponentInfo{com.alquran.pro/com.alquran.pro.MainActivity}" drawable="alquran_pro"/>
     <item component="com.alquran.pro" drawable="alquran_pro"/>
-    <item component="ComponentInfo{bin.mt.plus/bin.mt.plus.MainActivity}" drawable="mt_manager"/>
+    <item component="ComponentInfo{bin.mt.plus/bin.mt.plus.MainLightIcon}" drawable="mt_manager"/>
     <item component="bin.mt.plus" drawable="mt_manager"/>
-    <item component="ComponentInfo{com.whatsapp/com.whatsapp.MainActivity}" drawable="whatsapp"/>
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="whatsapp"/>
     <item component="com.whatsapp" drawable="whatsapp"/>
-    <item component="ComponentInfo{com.whatsapp.w4b/com.whatsapp.w4b.MainActivity}" drawable="whatsapp_business"/>
-    <item component="com.whatsapp.w4b" drawable="whatsapp_business"/>
-    <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.MainActivity}" drawable="telegram"/>
-    <item component="org.telegram.messenger" drawable="telegram"/>
-    <item component="ComponentInfo{org.thoughtcrime.securesms/org.thoughtcrime.securesms.MainActivity}" drawable="signal"/>
-    <item component="org.thoughtcrime.securesms" drawable="signal"/>
-    <item component="ComponentInfo{com.facebook.orca/com.facebook.orca.MainActivity}" drawable="messenger"/>
-    <item component="com.facebook.orca" drawable="messenger"/>
-    <item component="ComponentInfo{jp.naver.line.android/jp.naver.line.android.MainActivity}" drawable="line"/>
-    <item component="jp.naver.line.android" drawable="line"/>
-    <item component="ComponentInfo{com.instagram.android/com.instagram.android.MainActivity}" drawable="instagram"/>
-    <item component="com.instagram.android" drawable="instagram"/>
-    <item component="ComponentInfo{com.instagram.barcelona/com.instagram.barcelona.MainActivity}" drawable="threads"/>
-    <item component="com.instagram.barcelona" drawable="threads"/>
     <item component="ComponentInfo{com.facebook.katana/com.facebook.katana.MainActivity}" drawable="facebook"/>
     <item component="com.facebook.katana" drawable="facebook"/>
+    <item component="ComponentInfo{com.facebook.lite/com.facebook.lite.MainActivity}" drawable="facebook"/>
+    <item component="com.facebook.lite" drawable="facebook"/>
     <item component="ComponentInfo{com.ss.android.ugc.trill/com.ss.android.ugc.trill.MainActivity}" drawable="tiktok"/>
     <item component="com.ss.android.ugc.trill" drawable="tiktok"/>
-    <item component="ComponentInfo{com.zhiliaoapp.musically/com.zhiliaoapp.musically.MainActivity}" drawable="tiktok"/>
+    <item component="ComponentInfo{com.zhiliaoapp.musically/com.windukk.mod.icon.default}" drawable="tiktok"/>
     <item component="com.zhiliaoapp.musically" drawable="tiktok"/>
-    <item component="ComponentInfo{com.twitter.android/com.twitter.android.MainActivity}" drawable="x_twitter"/>
-    <item component="com.twitter.android" drawable="x_twitter"/>
-    <item component="ComponentInfo{com.snapchat.android/com.snapchat.android.MainActivity}" drawable="snapchat"/>
-    <item component="com.snapchat.android" drawable="snapchat"/>
-    <item component="ComponentInfo{com.pinterest/com.pinterest.MainActivity}" drawable="pinterest"/>
+    <item component="ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}" drawable="pinterest"/>
     <item component="com.pinterest" drawable="pinterest"/>
-    <item component="ComponentInfo{com.reddit.frontpage/com.reddit.frontpage.MainActivity}" drawable="reddit"/>
-    <item component="com.reddit.frontpage" drawable="reddit"/>
-    <item component="ComponentInfo{com.linkedin.android/com.linkedin.android.MainActivity}" drawable="linkedin"/>
-    <item component="com.linkedin.android" drawable="linkedin"/>
-    <item component="ComponentInfo{com.discord/com.discord.MainActivity}" drawable="discord"/>
+    <item component="ComponentInfo{com.discord/com.discord.main.MainDefault}" drawable="discord"/>
     <item component="com.discord" drawable="discord"/>
-    <item component="ComponentInfo{com.shopee.id/com.shopee.id.MainActivity}" drawable="shopee"/>
+    <item component="ComponentInfo{com.shopee.id/com.shopee.app.biz.home.ui.home.HomeActivity}" drawable="shopee"/>
     <item component="com.shopee.id" drawable="shopee"/>
-    <item component="ComponentInfo{com.tokopedia.tkpd/com.tokopedia.tkpd.MainActivity}" drawable="tokopedia"/>
-    <item component="com.tokopedia.tkpd" drawable="tokopedia"/>
-    <item component="ComponentInfo{com.lazada.android/com.lazada.android.MainActivity}" drawable="lazada"/>
-    <item component="com.lazada.android" drawable="lazada"/>
-    <item component="ComponentInfo{blibli.mobile.commerce/blibli.mobile.commerce.MainActivity}" drawable="blibli"/>
-    <item component="blibli.mobile.commerce" drawable="blibli"/>
-    <item component="ComponentInfo{com.bukalapak.android/com.bukalapak.android.MainActivity}" drawable="bukalapak"/>
-    <item component="com.bukalapak.android" drawable="bukalapak"/>
-    <item component="ComponentInfo{com.app.tokobagus.betterb/com.app.tokobagus.betterb.MainActivity}" drawable="olx"/>
-    <item component="com.app.tokobagus.betterb" drawable="olx"/>
-    <item component="ComponentInfo{com.gojek.app/com.gojek.app.MainActivity}" drawable="gojek"/>
-    <item component="com.gojek.app" drawable="gojek"/>
-    <item component="ComponentInfo{com.grabtaxi.passenger/com.grabtaxi.passenger.MainActivity}" drawable="grab"/>
-    <item component="com.grabtaxi.passenger" drawable="grab"/>
-    <item component="ComponentInfo{sinet.startup.inDriver/sinet.startup.inDriver.MainActivity}" drawable="indrive"/>
-    <item component="sinet.startup.inDriver" drawable="indrive"/>
-    <item component="ComponentInfo{com.taxsee.taxsee/com.taxsee.taxsee.MainActivity}" drawable="maxim"/>
-    <item component="com.taxsee.taxsee" drawable="maxim"/>
     <item component="ComponentInfo{com.gojek.gopay/com.gojek.gopay.MainActivity}" drawable="gopay"/>
     <item component="com.gojek.gopay" drawable="gopay"/>
-    <item component="ComponentInfo{id.dana/id.dana.MainActivity}" drawable="dana"/>
-    <item component="id.dana" drawable="dana"/>
-    <item component="ComponentInfo{ovo.id/ovo.id.MainActivity}" drawable="ovo"/>
-    <item component="ovo.id" drawable="ovo"/>
-    <item component="ComponentInfo{com.telkom.mwallet/com.telkom.mwallet.MainActivity}" drawable="linkaja"/>
-    <item component="com.telkom.mwallet" drawable="linkaja"/>
-    <item component="ComponentInfo{com.telkomsel.tcash/com.telkomsel.tcash.MainActivity}" drawable="linkaja"/>
-    <item component="com.telkomsel.tcash" drawable="linkaja"/>
-    <item component="ComponentInfo{id.flip/id.flip.MainActivity}" drawable="flip"/>
-    <item component="id.flip" drawable="flip"/>
-    <item component="ComponentInfo{id.bmri.livin/id.bmri.livin.MainActivity}" drawable="livin_mandiri"/>
-    <item component="id.bmri.livin" drawable="livin_mandiri"/>
-    <item component="ComponentInfo{id.co.bri.brimo/id.co.bri.brimo.MainActivity}" drawable="brimo"/>
-    <item component="id.co.bri.brimo" drawable="brimo"/>
-    <item component="ComponentInfo{com.bca/com.bca.MainActivity}" drawable="bca_mobile"/>
-    <item component="com.bca" drawable="bca_mobile"/>
-    <item component="ComponentInfo{com.bca.mybca.omni.android/com.bca.mybca.omni.android.MainActivity}" drawable="mybca"/>
-    <item component="com.bca.mybca.omni.android" drawable="mybca"/>
-    <item component="ComponentInfo{com.btpn.dc/com.btpn.dc.MainActivity}" drawable="jenius"/>
-    <item component="com.btpn.dc" drawable="jenius"/>
-    <item component="ComponentInfo{id.co.seabank.digitalbank/id.co.seabank.digitalbank.MainActivity}" drawable="seabank"/>
-    <item component="id.co.seabank.digitalbank" drawable="seabank"/>
-    <item component="ComponentInfo{com.jago.digitalbanking/com.jago.digitalbanking.MainActivity}" drawable="bank_jago"/>
-    <item component="com.jago.digitalbanking" drawable="bank_jago"/>
-    <item component="ComponentInfo{com.bcadigital.blu/com.bcadigital.blu.MainActivity}" drawable="blu_bca"/>
-    <item component="com.bcadigital.blu" drawable="blu_bca"/>
-    <item component="ComponentInfo{com.bsi.mobile/com.bsi.mobile.MainActivity}" drawable="bsi_mobile"/>
-    <item component="com.bsi.mobile" drawable="bsi_mobile"/>
-    <item component="ComponentInfo{com.finaccel.android/com.finaccel.android.MainActivity}" drawable="kredivo"/>
-    <item component="com.finaccel.android" drawable="kredivo"/>
-    <item component="ComponentInfo{id.akulaku.app/id.akulaku.app.MainActivity}" drawable="akulaku"/>
-    <item component="id.akulaku.app" drawable="akulaku"/>
-    <item component="ComponentInfo{com.traveloka.android/com.traveloka.android.MainActivity}" drawable="traveloka"/>
-    <item component="com.traveloka.android" drawable="traveloka"/>
-    <item component="ComponentInfo{com.tiket.gits/com.tiket.gits.MainActivity}" drawable="tiket_com"/>
-    <item component="com.tiket.gits" drawable="tiket_com"/>
-    <item component="ComponentInfo{id.kai.kaiaccessmobile/id.kai.kaiaccessmobile.MainActivity}" drawable="kai_access"/>
-    <item component="id.kai.kaiaccessmobile" drawable="kai_access"/>
-    <item component="ComponentInfo{com.agoda.mobile.consumer/com.agoda.mobile.consumer.MainActivity}" drawable="agoda"/>
-    <item component="com.agoda.mobile.consumer" drawable="agoda"/>
-    <item component="ComponentInfo{com.booking/com.booking.MainActivity}" drawable="booking_com"/>
-    <item component="com.booking" drawable="booking_com"/>
-    <item component="ComponentInfo{com.airbnb.android/com.airbnb.android.MainActivity}" drawable="airbnb"/>
-    <item component="com.airbnb.android" drawable="airbnb"/>
-    <item component="ComponentInfo{com.telkomsel.telkomselcm/com.telkomsel.telkomselcm.MainActivity}" drawable="mytelkomsel"/>
-    <item component="com.telkomsel.telkomselcm" drawable="mytelkomsel"/>
     <item component="ComponentInfo{com.indosat.care/com.indosat.care.MainActivity}" drawable="myim3"/>
     <item component="com.indosat.care" drawable="myim3"/>
+    <item component="ComponentInfo{com.pure.indosat.care/com.digitral.modules.splash.SplashActivity}" drawable="myim3"/>
+    <item component="com.pure.indosat.care" drawable="myim3"/>
     <item component="ComponentInfo{com.icon.pln123/com.icon.pln123.MainActivity}" drawable="pln_mobile"/>
     <item component="com.icon.pln123" drawable="pln_mobile"/>
-    <item component="ComponentInfo{com.dafturn.mypertamina/com.dafturn.mypertamina.MainActivity}" drawable="mypertamina"/>
-    <item component="com.dafturn.mypertamina" drawable="mypertamina"/>
-    <item component="ComponentInfo{com.telkom.tracencare/com.telkom.tracencare.MainActivity}" drawable="satusehat"/>
-    <item component="com.telkom.tracencare" drawable="satusehat"/>
-    <item component="ComponentInfo{app.bpjs.mobile/app.bpjs.mobile.MainActivity}" drawable="mobile_jkn"/>
-    <item component="app.bpjs.mobile" drawable="mobile_jkn"/>
-    <item component="ComponentInfo{com.android.chrome/com.android.chrome.MainActivity}" drawable="chrome"/>
+    <item component="ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}" drawable="chrome"/>
     <item component="com.android.chrome" drawable="chrome"/>
-    <item component="ComponentInfo{org.mozilla.firefox/org.mozilla.firefox.MainActivity}" drawable="firefox"/>
-    <item component="org.mozilla.firefox" drawable="firefox"/>
-    <item component="ComponentInfo{com.brave.browser/com.brave.browser.MainActivity}" drawable="brave"/>
+    <item component="ComponentInfo{com.brave.browser/com.google.android.apps.chrome.Main}" drawable="brave"/>
     <item component="com.brave.browser" drawable="brave"/>
-    <item component="ComponentInfo{com.opera.browser/com.opera.browser.MainActivity}" drawable="opera"/>
-    <item component="com.opera.browser" drawable="opera"/>
-    <item component="ComponentInfo{com.microsoft.emmx/com.microsoft.emmx.MainActivity}" drawable="edge"/>
-    <item component="com.microsoft.emmx" drawable="edge"/>
-    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.MainActivity}" drawable="gmail"/>
+    <item component="ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}" drawable="gmail"/>
     <item component="com.google.android.gm" drawable="gmail"/>
-    <item component="ComponentInfo{com.microsoft.office.outlook/com.microsoft.office.outlook.MainActivity}" drawable="outlook"/>
-    <item component="com.microsoft.office.outlook" drawable="outlook"/>
-    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.apps.maps.MainActivity}" drawable="maps"/>
+    <item component="ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}" drawable="maps"/>
     <item component="com.google.android.apps.maps" drawable="maps"/>
-    <item component="ComponentInfo{com.waze/com.waze.MainActivity}" drawable="waze"/>
-    <item component="com.waze" drawable="waze"/>
-    <item component="ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.MainActivity}" drawable="drive"/>
-    <item component="com.google.android.apps.docs" drawable="drive"/>
-    <item component="ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.editors.docs.MainActivity}" drawable="docs"/>
-    <item component="com.google.android.apps.docs.editors.docs" drawable="docs"/>
-    <item component="ComponentInfo{com.google.android.apps.docs.editors.sheets/com.google.android.apps.docs.editors.sheets.MainActivity}" drawable="sheets"/>
-    <item component="com.google.android.apps.docs.editors.sheets" drawable="sheets"/>
-    <item component="ComponentInfo{com.google.android.apps.docs.editors.slides/com.google.android.apps.docs.editors.slides.MainActivity}" drawable="slides"/>
-    <item component="com.google.android.apps.docs.editors.slides" drawable="slides"/>
-    <item component="ComponentInfo{com.google.android.keep/com.google.android.keep.MainActivity}" drawable="keep"/>
-    <item component="com.google.android.keep" drawable="keep"/>
-    <item component="ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.MainActivity}" drawable="translate"/>
-    <item component="com.google.android.apps.translate" drawable="translate"/>
-    <item component="ComponentInfo{com.android.vending/com.android.vending.MainActivity}" drawable="play_store"/>
+    <item component="ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}" drawable="play_store"/>
     <item component="com.android.vending" drawable="play_store"/>
-    <item component="ComponentInfo{com.google.android.apps.meetings/com.google.android.apps.meetings.MainActivity}" drawable="meet"/>
-    <item component="com.google.android.apps.meetings" drawable="meet"/>
-    <item component="ComponentInfo{us.zoom.videomeetings/us.zoom.videomeetings.MainActivity}" drawable="zoom"/>
-    <item component="us.zoom.videomeetings" drawable="zoom"/>
-    <item component="ComponentInfo{com.microsoft.teams/com.microsoft.teams.MainActivity}" drawable="teams"/>
-    <item component="com.microsoft.teams" drawable="teams"/>
-    <item component="ComponentInfo{com.Slack/com.Slack.MainActivity}" drawable="slack"/>
-    <item component="com.Slack" drawable="slack"/>
-    <item component="ComponentInfo{notion.id/notion.id.MainActivity}" drawable="notion"/>
-    <item component="notion.id" drawable="notion"/>
-    <item component="ComponentInfo{com.trello/com.trello.MainActivity}" drawable="trello"/>
-    <item component="com.trello" drawable="trello"/>
-    <item component="ComponentInfo{com.dropbox.android/com.dropbox.android.MainActivity}" drawable="dropbox"/>
-    <item component="com.dropbox.android" drawable="dropbox"/>
-    <item component="ComponentInfo{com.microsoft.skydrive/com.microsoft.skydrive.MainActivity}" drawable="onedrive"/>
-    <item component="com.microsoft.skydrive" drawable="onedrive"/>
-    <item component="ComponentInfo{com.microsoft.office.word/com.microsoft.office.word.MainActivity}" drawable="word"/>
-    <item component="com.microsoft.office.word" drawable="word"/>
-    <item component="ComponentInfo{com.microsoft.office.excel/com.microsoft.office.excel.MainActivity}" drawable="excel"/>
-    <item component="com.microsoft.office.excel" drawable="excel"/>
-    <item component="ComponentInfo{com.microsoft.office.powerpoint/com.microsoft.office.powerpoint.MainActivity}" drawable="powerpoint"/>
-    <item component="com.microsoft.office.powerpoint" drawable="powerpoint"/>
-    <item component="ComponentInfo{com.google.android.youtube/com.google.android.youtube.MainActivity}" drawable="youtube"/>
-    <item component="com.google.android.youtube" drawable="youtube"/>
-    <item component="ComponentInfo{com.netflix.mediaclient/com.netflix.mediaclient.MainActivity}" drawable="netflix"/>
-    <item component="com.netflix.mediaclient" drawable="netflix"/>
-    <item component="ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}" drawable="spotify"/>
-    <item component="com.spotify.music" drawable="spotify"/>
-    <item component="ComponentInfo{com.vidio.android/com.vidio.android.MainActivity}" drawable="vidio"/>
-    <item component="com.vidio.android" drawable="vidio"/>
-    <item component="ComponentInfo{com.viu.phone/com.viu.phone.MainActivity}" drawable="viu"/>
-    <item component="com.viu.phone" drawable="viu"/>
-    <item component="ComponentInfo{tv.twitch.android.app/tv.twitch.android.app.MainActivity}" drawable="twitch"/>
-    <item component="tv.twitch.android.app" drawable="twitch"/>
-    <item component="ComponentInfo{com.soundcloud.android/com.soundcloud.android.MainActivity}" drawable="soundcloud"/>
-    <item component="com.soundcloud.android" drawable="soundcloud"/>
-    <item component="ComponentInfo{com.shazam.android/com.shazam.android.MainActivity}" drawable="shazam"/>
-    <item component="com.shazam.android" drawable="shazam"/>
-    <item component="ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity}" drawable="capcut"/>
+    <item component="ComponentInfo{com.lemon.lvoverseas/com.vega.main.MainActivity}" drawable="capcut"/>
     <item component="com.lemon.lvoverseas" drawable="capcut"/>
-    <item component="ComponentInfo{com.canva.editor/com.canva.editor.MainActivity}" drawable="canva"/>
-    <item component="com.canva.editor" drawable="canva"/>
-    <item component="ComponentInfo{com.picsart.studio/com.picsart.studio.MainActivity}" drawable="picsart"/>
-    <item component="com.picsart.studio" drawable="picsart"/>
-    <item component="ComponentInfo{com.adobe.lrmobile/com.adobe.lrmobile.MainActivity}" drawable="lightroom"/>
-    <item component="com.adobe.lrmobile" drawable="lightroom"/>
-    <item component="ComponentInfo{com.niksoftware.snapseed/com.niksoftware.snapseed.MainActivity}" drawable="snapseed"/>
-    <item component="com.niksoftware.snapseed" drawable="snapseed"/>
-    <item component="ComponentInfo{com.nexstreaming.app.kinemasterfree/com.nexstreaming.app.kinemasterfree.MainActivity}" drawable="kinemaster"/>
-    <item component="com.nexstreaming.app.kinemasterfree" drawable="kinemaster"/>
-    <item component="ComponentInfo{com.alightcreative.motion/com.alightcreative.motion.MainActivity}" drawable="alight_motion"/>
-    <item component="com.alightcreative.motion" drawable="alight_motion"/>
-    <item component="ComponentInfo{com.mobile.legends/com.mobile.legends.MainActivity}" drawable="mobile_legends"/>
+    <item component="ComponentInfo{com.mobile.legends/com.moba.unityplugin.MobaGameMainActivityWithExtractor}" drawable="mobile_legends"/>
     <item component="com.mobile.legends" drawable="mobile_legends"/>
-    <item component="ComponentInfo{com.roblox.client/com.roblox.client.MainActivity}" drawable="roblox"/>
+    <item component="ComponentInfo{com.roblox.client/com.roblox.client.startup.LauncherAliasMain}" drawable="roblox"/>
     <item component="com.roblox.client" drawable="roblox"/>
-    <item component="ComponentInfo{com.dts.freefireth/com.dts.freefireth.MainActivity}" drawable="free_fire"/>
-    <item component="com.dts.freefireth" drawable="free_fire"/>
-    <item component="ComponentInfo{com.tencent.ig/com.tencent.ig.MainActivity}" drawable="pubg_mobile"/>
-    <item component="com.tencent.ig" drawable="pubg_mobile"/>
-    <item component="ComponentInfo{com.miHoYo.GenshinImpact/com.miHoYo.GenshinImpact.MainActivity}" drawable="genshin_impact"/>
-    <item component="com.miHoYo.GenshinImpact" drawable="genshin_impact"/>
-    <item component="ComponentInfo{jp.konami.pesam/jp.konami.pesam.MainActivity}" drawable="efootball"/>
-    <item component="jp.konami.pesam" drawable="efootball"/>
-    <item component="ComponentInfo{com.activision.callofduty.shooter/com.activision.callofduty.shooter.MainActivity}" drawable="cod_mobile"/>
-    <item component="com.activision.callofduty.shooter" drawable="cod_mobile"/>
-    <item component="ComponentInfo{com.riotgames.league.wildrift/com.riotgames.league.wildrift.MainActivity}" drawable="wild_rift"/>
-    <item component="com.riotgames.league.wildrift" drawable="wild_rift"/>
-    <item component="ComponentInfo{com.supercell.clashofclans/com.supercell.clashofclans.MainActivity}" drawable="clash_of_clans"/>
-    <item component="com.supercell.clashofclans" drawable="clash_of_clans"/>
-    <item component="ComponentInfo{com.supercell.clashroyale/com.supercell.clashroyale.MainActivity}" drawable="clash_royale"/>
-    <item component="com.supercell.clashroyale" drawable="clash_royale"/>
-    <item component="ComponentInfo{com.king.candycrushsaga/com.king.candycrushsaga.MainActivity}" drawable="candy_crush"/>
-    <item component="com.king.candycrushsaga" drawable="candy_crush"/>
-    <item component="ComponentInfo{com.innersloth.spacemafia/com.innersloth.spacemafia.MainActivity}" drawable="among_us"/>
-    <item component="com.innersloth.spacemafia" drawable="among_us"/>
-    <item component="ComponentInfo{com.mojang.minecraftpe/com.mojang.minecraftpe.MainActivity}" drawable="minecraft"/>
-    <item component="com.mojang.minecraftpe" drawable="minecraft"/>
-    <item component="ComponentInfo{com.kitkagames.fallbuddies/com.kitkagames.fallbuddies.MainActivity}" drawable="stumble_guys"/>
-    <item component="com.kitkagames.fallbuddies" drawable="stumble_guys"/>
-    <item component="ComponentInfo{com.miniclip.eightballpool/com.miniclip.eightballpool.MainActivity}" drawable="eight_ball_pool"/>
-    <item component="com.miniclip.eightballpool" drawable="eight_ball_pool"/>
-    <item component="ComponentInfo{com.ludo.king/com.ludo.king.MainActivity}" drawable="ludo_king"/>
-    <item component="com.ludo.king" drawable="ludo_king"/>
-    <item component="ComponentInfo{com.higgs.domino/com.higgs.domino.MainActivity}" drawable="higgs_domino"/>
-    <item component="com.higgs.domino" drawable="higgs_domino"/>
     <item component="ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}" drawable="chatgpt"/>
     <item component="com.openai.chatgpt" drawable="chatgpt"/>
-    <item component="ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.MainActivity}" drawable="gemini"/>
+    <item component="ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}" drawable="gemini"/>
     <item component="com.google.android.apps.bard" drawable="gemini"/>
-    <item component="ComponentInfo{com.microsoft.copilot/com.microsoft.copilot.MainActivity}" drawable="copilot"/>
-    <item component="com.microsoft.copilot" drawable="copilot"/>
-    <item component="ComponentInfo{ai.perplexity.app.android/ai.perplexity.app.android.MainActivity}" drawable="perplexity"/>
-    <item component="ai.perplexity.app.android" drawable="perplexity"/>
-    <item component="ComponentInfo{com.duolingo/com.duolingo.MainActivity}" drawable="duolingo"/>
-    <item component="com.duolingo" drawable="duolingo"/>
-    <item component="ComponentInfo{com.ruangguru.livestudents/com.ruangguru.livestudents.MainActivity}" drawable="ruangguru"/>
-    <item component="com.ruangguru.livestudents" drawable="ruangguru"/>
-    <item component="ComponentInfo{com.halodoc.android/com.halodoc.android.MainActivity}" drawable="halodoc"/>
-    <item component="com.halodoc.android" drawable="halodoc"/>
-    <item component="ComponentInfo{com.alodokter.android/com.alodokter.android.MainActivity}" drawable="alodokter"/>
-    <item component="com.alodokter.android" drawable="alodokter"/>
-    <item component="ComponentInfo{com.bitsmedia.android.muslimpro/com.bitsmedia.android.muslimpro.MainActivity}" drawable="muslim_pro"/>
-    <item component="com.bitsmedia.android.muslimpro" drawable="muslim_pro"/>
-    <item component="ComponentInfo{com.quran.labs.androidquran/com.quran.labs.androidquran.MainActivity}" drawable="quran_app"/>
-    <item component="com.quran.labs.androidquran" drawable="quran_app"/>
-    <item component="ComponentInfo{wp.wattpad/wp.wattpad.MainActivity}" drawable="wattpad"/>
-    <item component="wp.wattpad" drawable="wattpad"/>
-    <item component="ComponentInfo{com.naver.linewebtoon/com.naver.linewebtoon.MainActivity}" drawable="webtoon"/>
-    <item component="com.naver.linewebtoon" drawable="webtoon"/>
-    <item component="ComponentInfo{com.strava/com.strava.MainActivity}" drawable="strava"/>
-    <item component="com.strava" drawable="strava"/>
-    <item component="ComponentInfo{com.sec.android.app.shealth/com.sec.android.app.shealth.MainActivity}" drawable="samsung_health"/>
-    <item component="com.sec.android.app.shealth" drawable="samsung_health"/>
-    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.MainActivity}" drawable="authenticator"/>
+    <item component="ComponentInfo{com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity}" drawable="authenticator"/>
     <item component="com.google.android.apps.authenticator2" drawable="authenticator"/>
-    <item component="ComponentInfo{com.x8bit.bitwarden/com.x8bit.bitwarden.MainActivity}" drawable="bitwarden"/>
-    <item component="com.x8bit.bitwarden" drawable="bitwarden"/>
-    <item component="ComponentInfo{com.termux/com.termux.MainActivity}" drawable="termux"/>
-    <item component="com.termux" drawable="termux"/>
-    <item component="ComponentInfo{ru.zdevs.zarchiver/ru.zdevs.zarchiver.MainActivity}" drawable="zarchiver"/>
-    <item component="ru.zdevs.zarchiver" drawable="zarchiver"/>
-    <item component="ComponentInfo{pl.solidexplorer2/pl.solidexplorer2.MainActivity}" drawable="solid_explorer"/>
-    <item component="pl.solidexplorer2" drawable="solid_explorer"/>
-    <item component="ComponentInfo{com.dv.adm/com.dv.adm.MainActivity}" drawable="adm"/>
-    <item component="com.dv.adm" drawable="adm"/>
-    <item component="ComponentInfo{com.lenovo.anyshare.gps/com.lenovo.anyshare.gps.MainActivity}" drawable="shareit"/>
-    <item component="com.lenovo.anyshare.gps" drawable="shareit"/>
+    <item component="ComponentInfo{com.arbdev.devbox/com.arbdev.devbox.MainActivity}" drawable="devbox"/>
+    <item component="com.arbdev.devbox" drawable="devbox"/>
+    <item component="ComponentInfo{com.fengiiley.frlegends/com.unity3d.player.UnityPlayerActivity}" drawable="fr_legends"/>
+    <item component="com.fengiiley.frlegends" drawable="fr_legends"/>
+    <item component="ComponentInfo{com.arbdev.sapay/com.arbdev.sapay.MainActivity}" drawable="sapay"/>
+    <item component="com.arbdev.sapay" drawable="sapay"/>
+    <item component="ComponentInfo{com.facebook.aura/com.facebook.aura.main.AuraMainActivity}" drawable="muse"/>
+    <item component="com.facebook.aura" drawable="muse"/>
+    <item component="ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}" drawable="google"/>
+    <item component="com.google.android.googlequicksearchbox" drawable="google"/>
+    <item component="ComponentInfo{org.swiftapps.swiftbackup/org.swiftapps.swiftbackup.intro.IntroActivity}" drawable="swift_backup"/>
+    <item component="org.swiftapps.swiftbackup" drawable="swift_backup"/>
+    <item component="ComponentInfo{org.zwanoo.android.speedtest/com.ookla.mobile4.screens.main.MainActivity}" drawable="speedtest"/>
+    <item component="org.zwanoo.android.speedtest" drawable="speedtest"/>
+    <item component="ComponentInfo{org.telegram.group/org.telegram.messenger.DefaultIcon}" drawable="turrit"/>
+    <item component="org.telegram.group" drawable="turrit"/>
+    <item component="ComponentInfo{org.chromium.webapk.a64a66186e5ed52e0_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity}" drawable="virustotal"/>
+    <item component="org.chromium.webapk.a64a66186e5ed52e0_v2" drawable="virustotal"/>
+    <item component="ComponentInfo{com.apkmirror.helper.prod/com.apkmirror.presentation.MainActivity}" drawable="apkmirror"/>
+    <item component="com.apkmirror.helper.prod" drawable="apkmirror"/>
+    <item component="ComponentInfo{com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity}" drawable="asistent"/>
+    <item component="com.google.android.apps.googleassistant" drawable="asistent"/>
+    <item component="ComponentInfo{com.android.fmradio/com.android.fmradio.FmMainActivity}" drawable="radio_fm"/>
+    <item component="com.android.fmradio" drawable="radio_fm"/>
+    <item component="ComponentInfo{com.google.android.apps.credentialmanager/com.google.android.apps.credentialmanager.launcher.LauncherActivity}" drawable="sandi"/>
+    <item component="com.google.android.apps.credentialmanager" drawable="sandi"/>
+    <item component="ComponentInfo{tipz.viola/tipz.viola.LauncherActivity}" drawable="viola_next"/>
+    <item component="tipz.viola" drawable="viola_next"/>
+    <item component="ComponentInfo{com.wmods.wppenhacer/com.wmods.wppenhacer.activities.MainActivity}" drawable="wa_enhancer"/>
+    <item component="com.wmods.wppenhacer" drawable="wa_enhancer"/>
+    <item component="ComponentInfo{com.pawxy.browser/com.pawxy.browser.core.Browser$A}" drawable="pawxy"/>
+    <item component="com.pawxy.browser" drawable="pawxy"/>
+    <item component="ComponentInfo{com.reveny.nativecheck/com.reveny.nativecheck.ui.activity.MainActivity}" drawable="native_detector"/>
+    <item component="com.reveny.nativecheck" drawable="native_detector"/>
+    <item component="ComponentInfo{org.lsposed.corepatch/org.lsposed.corepatch.LauncherAlias}" drawable="patch_inti"/>
+    <item component="org.lsposed.corepatch" drawable="patch_inti"/>
+    <item component="ComponentInfo{io.github.a13e300.ksuwebui/io.github.a13e300.ksuwebui.MainActivity}" drawable="ksu_webui"/>
+    <item component="io.github.a13e300.ksuwebui" drawable="ksu_webui"/>
+    <item component="ComponentInfo{io.github.vvb2060.magisk/com.topjohnwu.magisk.ui.MainActivity}" drawable="alpha"/>
+    <item component="io.github.vvb2060.magisk" drawable="alpha"/>
+    <item component="ComponentInfo{flar2.devcheck/flar2.devcheck.SplashActivity}" drawable="devcheck"/>
+    <item component="flar2.devcheck" drawable="devcheck"/>
+    <item component="ComponentInfo{com.google.android.apps.labs.whisk/com.google.android.apps.labs.whisk.MainActivity}" drawable="flow"/>
+    <item component="com.google.android.apps.labs.whisk" drawable="flow"/>
+    <item component="ComponentInfo{org.akanework.gramophone/org.akanework.gramophone.ui.MainActivity}" drawable="gramophone"/>
+    <item component="org.akanework.gramophone" drawable="gramophone"/>
+    <item component="ComponentInfo{org.frknkrc44.hma_oss/org.frknkrc44.hma_oss.MainActivityLauncher}" drawable="hma_oss"/>
+    <item component="org.frknkrc44.hma_oss" drawable="hma_oss"/>
+    <item component="ComponentInfo{com.sahalos.hpmonitor/com.sahalos.hpmonitor.MainActivity}" drawable="hp_monitor"/>
+    <item component="com.sahalos.hpmonitor" drawable="hp_monitor"/>
+    <item component="ComponentInfo{com.alphainventor.filemanager/com.alphainventor.filemanager.activity.MainActivity}" drawable="file_manager"/>
+    <item component="com.alphainventor.filemanager" drawable="file_manager"/>
+    <item component="ComponentInfo{me.fukia.yaoyoro.recorder/org.lineageos.recorder.RecorderActivity}" drawable="recorder"/>
+    <item component="me.fukia.yaoyoro.recorder" drawable="recorder"/>
+    <item component="ComponentInfo{com.sahalos.sboard/com.sahalos.sboard.MainActivity}" drawable="sboard"/>
+    <item component="com.sahalos.sboard" drawable="sboard"/>
+    <item component="ComponentInfo{com.android.stk/com.android.stk.StkMain}" drawable="sim_toolkit"/>
+    <item component="com.android.stk" drawable="sim_toolkit"/>
+    <item component="ComponentInfo{com.arbdevai.sfreshpack/com.arbdevai.sfreshpack.MainActivity}" drawable="sfresh_pack"/>
+    <item component="com.arbdevai.sfreshpack" drawable="sfresh_pack"/>
     <item component=":PHONE" drawable="phone"/>
     <item component=":SMS" drawable="messages"/>
     <item component=":CAMERA" drawable="camera"/>
