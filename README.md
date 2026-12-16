@@ -5,7 +5,7 @@ bayangan panjang diagonal + highlight glossy. Fokus aplikasi Indonesia.
 **Tanpa izin apa pun** — tidak ada INTERNET, tidak ada boot receiver,
 tidak ada billing. APK kecil (<6 MB) dibanding pack ribuan ikon.
 
-![Contact sheet](docs/contact-sheet.png)
+![Contact sheet redraw](docs/contact-sheet-redraw.png)
 
 ## Cara pakai
 
@@ -25,38 +25,32 @@ Update: pack sengaja tanpa izin INTERNET, jadi tombol cek update membuka
 halaman Releases di browser. Unduh APK terbaru dan pasang di atas versi
 lama (signing key sama untuk semua rilis pack ini).
 
-## Gelombang 1 (154 ikon)
+## v1.1.0 — 68 ikon gambar ulang mirip logo
 
-- **AI** (4): ChatGPT, Gemini, Copilot, Perplexity
-- **Alat** (7): Authenticator, Bitwarden, Termux, ZArchiver, Solid Explorer, ADM, SHAREit
-- **Belajar** (4): Duolingo, Ruangguru, Muslim Pro, Quran
-- **Belanja** (6): Shopee, Tokopedia, Lazada, Blibli, Bukalapak, OLX
-- **Browser** (5): Chrome, Firefox, Brave, Opera, Edge
-- **Game** (17): Mobile Legends, Roblox, Free Fire, PUBG Mobile, Genshin Impact, eFootball, Call of Duty Mobile, Wild Rift, Clash of Clans, Clash Royale, Candy Crush, Among Us, Minecraft, Stumble Guys, 8 Ball Pool, Ludo King, Higgs Domino
-- **Hiburan** (10): YouTube, Netflix, Spotify, Vidio, Viu, Twitch, SoundCloud, Shazam, Wattpad, Webtoon
-- **Kesehatan** (4): Halodoc, Alodokter, Strava, Samsung Health
-- **Keuangan** (16): GoPay, DANA, OVO, LinkAja, Flip, Livin' by Mandiri, BRImo, BCA mobile, myBCA, Jenius, SeaBank, Bank Jago, blu BCA Digital, BSI Mobile, Kredivo, Akulaku
-- **Komunikasi** (10): WhatsApp, WhatsApp Business, Telegram, Signal, Messenger, LINE, Google Meet, Zoom, Microsoft Teams, Slack
-- **Kreatif** (7): CapCut, Canva, Picsart, Lightroom, Snapseed, KineMaster, Alight Motion
-- **Layanan** (6): MyTelkomsel, myIM3, PLN Mobile, MyPertamina, SatuSehat, Mobile JKN
-- **Perjalanan** (8): Traveloka, tiket.com, KAI Access, Agoda, Booking.com, Airbnb, Google Maps, Waze
-- **Produktivitas** (15): Gmail, Outlook, Google Drive, Google Docs, Google Sheets, Google Slides, Google Keep, Google Translate, Notion, Trello, Dropbox, OneDrive, Word, Excel, PowerPoint
-- **Sistem** (21): Telepon, Pesan, Kamera, Galeri, Jam, Kalender, Kontak, Kalkulator, Pengaturan, File, Browser, Email, SLauncher, DevMCP, Sclone, Sstiker, DrxTool, NASA Voucher, Al-Qur'an Pro, MT Manager, Play Store
-- **Sosial** (10): Instagram, Threads, Facebook, TikTok, X, Snapchat, Pinterest, Reddit, LinkedIn, Discord
-- **Transportasi** (4): Gojek, Grab, inDrive, Maxim
+Versi 1.0.x memakai glyph generik per kategori dan terbukti membingungkan
+di perangkat nyata (ikon tidak dikenali tanpa membaca label). Sejak
+v1.1.0 hanya **68 ikon yang digambar ulang mengikuti bentuk logo
+aplikasinya** yang dipetakan di `appfilter.xml` — termasuk WhatsApp,
+Shopee, TikTok, Chrome, Gmail, CapCut, Brave, PLN Mobile, dan Mobile
+Legends (emblem M geometris). Package dan activity pemetaan gelombang
+ini diambil persis dari perangkat acuan (70 launcher activity), bukan
+tebakan nama activity.
+
+Aplikasi lain **tidak** lagi ditampilkan dengan glyph generik: aplikasi
+yang belum digambar ulang jatuh ke masking ikon aslinya
+(`iconback`/`iconmask`/`iconupon`/`scale 0.8`) di launcher yang
+mendukungnya, jadi tetap dikenali. Katalog master lama (154 entri di
+`tools/apps.json`) tetap ada di repo sebagai bahan gelombang berikutnya,
+tetapi entri yang belum digambar ulang tidak dipetakan.
+
+Masih lemah dan diakui apa adanya: **Alpha** (topeng masih generik),
+**Muse** (huruf M bergantung warna biru), **Galeri/Foto** (pinwheel
+putih bisa terbaca bunga), dan **Patch Inti** (Android generik, tidak
+ada ikon manifest untuk diacu). ChatGPT juga masih pendekatan knot
+heksagonal. Perbaikan berikutnya mengikuti acuan ikon asli per aplikasi.
 
 Plus item generik `:PHONE :SMS :CAMERA :BROWSER :CALCULATOR :CALENDAR
 :CLOCK :CONTACTS :EMAIL :GALLERY` untuk launcher yang mendukungnya.
-
-Pemetaan gelombang 1 per package (activity belum terverifikasi satu per
-satu; parser SLauncher jatuh ke lookup per package). Sumber package name
-dicatat per aplikasi di `tools/apps.json` (`package_source`: audit acuan,
-daftar flowerpot Lawnchair lokal, web, file lokal, atau `unverified`
-untuk yang belum terbukti dari sumber yang bisa dicek — koreksi diterima
-lewat issue). Dari 154 aplikasi, **55 package berstatus `unverified`**;
-kalau package-nya salah ketik, dampaknya hanya ikon aplikasi itu tidak
-terpasang dan aplikasi tersebut dibungkus masking squircle seperti
-aplikasi tak terpetakan lainnya.
 
 ## Pipeline ikon (SVG murni)
 
@@ -69,31 +63,34 @@ bisa memakai `.svg` mentah, dan VectorDrawable tidak bisa menyatakan
 gradient + `<use>` + clip yang dipakai desain ini, jadi PNG nodpi dari
 master SVG adalah format keluarannya.
 
-Tambah aplikasi:
+Tambah aplikasi gambar ulang:
 
-1. Tambah entri di `tools/apps.json` (nama, package, dua warna gradasi,
-   glyph dari `tools/glyphs.py`, kategori, sumber package).
+1. Gambar glyph mengikuti logo aplikasi sebagai path di
+   `tools/redraw_*.py`, daftarkan metadata (nama, warna brand, package
+   persis) di `tools/redraw_meta.py`. Entri katalog lama ada di
+   `tools/apps.json`.
 2. `pip install cairosvg pillow && python3 tools/generate_icons.py`
    — mengenerate SVG master, PNG, `appfilter.xml`, `drawable.xml`,
    daftar preview, dan contact sheet. Jangan edit file hasil generate.
 3. `python3 tools/audit_icons.py` — gagal bila ada master non-vektor,
    PNG bukan 512x512, drawable appfilter hilang, atau manifest
    meminta izin.
-4. Glyph baru digambar sendiri sebagai path di `tools/glyphs.py`
-   (kotak 0..100, stroke tebal seragam). Jangan menyalin logo/artwork
-   pack lain.
+4. Glyph digambar sendiri sebagai path vektor (kotak 0..100, stroke
+   tebal seragam) mengikuti bentuk logo aplikasi agar dikenali. Jangan
+   menyalin file logo/artwork pack lain; ikon asli perangkat hanya acuan
+   lokal dan tidak di-commit.
 
 Sistem desain: canvas 512, tile squircle (superellipse) inset 8px,
-glyph putih di kotak tengah 232px, bayangan panjang diagonal dari
+glyph putih gambar ulang di kotak tengah 308px, bayangan panjang diagonal dari
 salinan vektor glyph yang sama ter-clip tile, highlight atas.
 `iconmask` memakai squircle yang sama persis supaya tidak ada
 double-crop/double-scale.
 
 ## Catatan merek
 
-Semua glyph digambar sendiri secara generik per kategori aplikasi
-(telepon, dompet, bank, belanja, ojol, musik, game, dst) — bukan salinan
-logo atau artwork icon pack mana pun. Nama aplikasi disebut hanya untuk
+Glyph digambar sendiri sebagai path vektor mengikuti bentuk logo
+aplikasi masing-masing agar dikenali — bukan salinan file logo atau
+artwork icon pack mana pun. Nama aplikasi disebut hanya untuk
 pemetaan ikon. Logo dan merek dagang adalah milik pemiliknya
 masing-masing; pack ini tidak berafiliasi, tidak didukung, dan tidak
 mengklaim hubungan dengan aplikasi mana pun yang terpetakan. Pemilik
