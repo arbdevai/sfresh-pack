@@ -8,147 +8,61 @@ contacts	Kontak	Sistem
 calculator	Kalkulator	Sistem
 settings	Pengaturan	Sistem
 files	File	Sistem
-browser	Browser	Sistem
-email	Email	Sistem
-slauncher	SLauncher	Sistem
 devmcp	DevMCP	Sistem
 sclone	Sclone	Sistem
 sstiker	Sstiker	Sistem
 drxtool	DrxTool	Sistem
-nasavoucher	NASA Voucher	Sistem
 alquran_pro	Al-Qur'an Pro	Sistem
 mt_manager	MT Manager	Sistem
 whatsapp	WhatsApp	Komunikasi
-whatsapp_business	WhatsApp Business	Komunikasi
-telegram	Telegram	Komunikasi
-signal	Signal	Komunikasi
-messenger	Messenger	Komunikasi
-line	LINE	Komunikasi
-instagram	Instagram	Sosial
-threads	Threads	Sosial
 facebook	Facebook	Sosial
 tiktok	TikTok	Sosial
-x_twitter	X	Sosial
-snapchat	Snapchat	Sosial
 pinterest	Pinterest	Sosial
-reddit	Reddit	Sosial
-linkedin	LinkedIn	Sosial
 discord	Discord	Sosial
 shopee	Shopee	Belanja
-tokopedia	Tokopedia	Belanja
-lazada	Lazada	Belanja
-blibli	Blibli	Belanja
-bukalapak	Bukalapak	Belanja
-olx	OLX	Belanja
-gojek	Gojek	Transportasi
-grab	Grab	Transportasi
-indrive	inDrive	Transportasi
-maxim	Maxim	Transportasi
 gopay	GoPay	Keuangan
-dana	DANA	Keuangan
-ovo	OVO	Keuangan
-linkaja	LinkAja	Keuangan
-flip	Flip	Keuangan
-livin_mandiri	Livin' by Mandiri	Keuangan
-brimo	BRImo	Keuangan
-bca_mobile	BCA mobile	Keuangan
-mybca	myBCA	Keuangan
-jenius	Jenius	Keuangan
-seabank	SeaBank	Keuangan
-bank_jago	Bank Jago	Keuangan
-blu_bca	blu BCA Digital	Keuangan
-bsi_mobile	BSI Mobile	Keuangan
-kredivo	Kredivo	Keuangan
-akulaku	Akulaku	Keuangan
-traveloka	Traveloka	Perjalanan
-tiket_com	tiket.com	Perjalanan
-kai_access	KAI Access	Perjalanan
-agoda	Agoda	Perjalanan
-booking_com	Booking.com	Perjalanan
-airbnb	Airbnb	Perjalanan
-mytelkomsel	MyTelkomsel	Layanan
 myim3	myIM3	Layanan
 pln_mobile	PLN Mobile	Layanan
-mypertamina	MyPertamina	Layanan
-satusehat	SatuSehat	Layanan
-mobile_jkn	Mobile JKN	Layanan
 chrome	Chrome	Browser
-firefox	Firefox	Browser
 brave	Brave	Browser
-opera	Opera	Browser
-edge	Edge	Browser
 gmail	Gmail	Produktivitas
-outlook	Outlook	Produktivitas
 maps	Google Maps	Perjalanan
-waze	Waze	Perjalanan
-drive	Google Drive	Produktivitas
-docs	Google Docs	Produktivitas
-sheets	Google Sheets	Produktivitas
-slides	Google Slides	Produktivitas
-keep	Google Keep	Produktivitas
-translate	Google Translate	Produktivitas
 play_store	Play Store	Sistem
-meet	Google Meet	Komunikasi
-zoom	Zoom	Komunikasi
-teams	Microsoft Teams	Komunikasi
-slack	Slack	Komunikasi
-notion	Notion	Produktivitas
-trello	Trello	Produktivitas
-dropbox	Dropbox	Produktivitas
-onedrive	OneDrive	Produktivitas
-word	Word	Produktivitas
-excel	Excel	Produktivitas
-powerpoint	PowerPoint	Produktivitas
-youtube	YouTube	Hiburan
-netflix	Netflix	Hiburan
-spotify	Spotify	Hiburan
-vidio	Vidio	Hiburan
-viu	Viu	Hiburan
-twitch	Twitch	Hiburan
-soundcloud	SoundCloud	Hiburan
-shazam	Shazam	Hiburan
 capcut	CapCut	Kreatif
-canva	Canva	Kreatif
-picsart	Picsart	Kreatif
-lightroom	Lightroom	Kreatif
-snapseed	Snapseed	Kreatif
-kinemaster	KineMaster	Kreatif
-alight_motion	Alight Motion	Kreatif
 mobile_legends	Mobile Legends	Game
 roblox	Roblox	Game
-free_fire	Free Fire	Game
-pubg_mobile	PUBG Mobile	Game
-genshin_impact	Genshin Impact	Game
-efootball	eFootball	Game
-cod_mobile	Call of Duty Mobile	Game
-wild_rift	Wild Rift	Game
-clash_of_clans	Clash of Clans	Game
-clash_royale	Clash Royale	Game
-candy_crush	Candy Crush	Game
-among_us	Among Us	Game
-minecraft	Minecraft	Game
-stumble_guys	Stumble Guys	Game
-eight_ball_pool	8 Ball Pool	Game
-ludo_king	Ludo King	Game
-higgs_domino	Higgs Domino	Game
 chatgpt	ChatGPT	AI
 gemini	Gemini	AI
-copilot	Copilot	AI
-perplexity	Perplexity	AI
-duolingo	Duolingo	Belajar
-ruangguru	Ruangguru	Belajar
-halodoc	Halodoc	Kesehatan
-alodokter	Alodokter	Kesehatan
-muslim_pro	Muslim Pro	Belajar
-quran_app	Quran	Belajar
-wattpad	Wattpad	Hiburan
-webtoon	Webtoon	Hiburan
-strava	Strava	Kesehatan
-samsung_health	Samsung Health	Kesehatan
 authenticator	Authenticator	Alat
-bitwarden	Bitwarden	Alat
-termux	Termux	Alat
-zarchiver	ZArchiver	Alat
-solid_explorer	Solid Explorer	Alat
-adm	ADM	Alat
-shareit	SHAREit	Alat
+devbox	DevBox	Prioritas
+fr_legends	FR Legends	Prioritas
+sapay	SaPay	Prioritas
+muse	Muse	Prioritas
+google	Google	Prioritas
+swift_backup	Swift Backup	Prioritas
+speedtest	Speedtest	Prioritas
+turrit	Turrit	Prioritas
+virustotal	VirusTotal	Prioritas
+apkmirror	APKMirror	Prioritas
+asistent	Asisten	Prioritas
+setelan	Setelan	Prioritas
+radio_fm	Radio FM	Prioritas
+sandi	Sandi	Prioritas
+viola_next	Viola Next	Prioritas
+wa_enhancer	Wa Enhancer	Prioritas
+pawxy	Pawxy	Prioritas
+native_detector	Native Detector	Prioritas
+patch_inti	Patch Inti	Prioritas
+ksu_webui	KsuWebUI	Prioritas
+alpha	Alpha	Prioritas
+devcheck	DevCheck	Prioritas
+flow	Flow	Prioritas
+gramophone	Gramophone	Prioritas
+hma_oss	HMA-OSS	Prioritas
+hp_monitor	HP Monitor	Prioritas
+indosat	Indosat	Prioritas
+file_manager	File Manager	Prioritas
+recorder	Perekam	Prioritas
+sboard	Sboard	Prioritas
+sim_toolkit	SIM Toolkit	Prioritas
+sfresh_pack	S Fresh Pack	Prioritas
