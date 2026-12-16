@@ -35,11 +35,21 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from glyphs import GLYPHS
+from redraw_meta import PRIORITY, ACTIVITY
+REDRAW = {}
+for _m in ("redraw_a", "redraw_b", "redraw_c", "redraw_d"):
+    try:
+        _mod = __import__(_m)
+        REDRAW.update(getattr(_mod, _m.upper()))
+    except ImportError:
+        pass
+PRIORITY_META = {d: (n, c, pkgs) for d, n, c, pkgs in PRIORITY}
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CANVAS = 512
 INSET = 8
-GLYPH_BOX = 232  # glyph occupies centered 232x232 of 512 (~45%)
+GLYPH_BOX = 232  # legacy generic glyph box
+REDRAW_BOX = 308  # redrawn brand glyphs bigger for recognition (~60%)
 SCALE = 0.8
 
 BACK_GRADIENTS = [
@@ -65,7 +75,7 @@ def squircle_path(inset=INSET, size=CANVAS, n=4.6, points=96):
 TILE = squircle_path()
 
 
-def tile_svg(c1, c2, glyph=None, highlight=True):
+def tile_svg(c1, c2, glyph=None, highlight=True, glyph_svg=None):
     """One pure-vector icon: gradient tile + long shadow + highlight + glyph."""
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {CANVAS} {CANVAS}" '
@@ -76,16 +86,17 @@ def tile_svg(c1, c2, glyph=None, highlight=True):
         "</linearGradient>",
         f'<clipPath id="tile"><path d="{TILE}"/></clipPath>',
     ]
-    if glyph:
-        off = (CANVAS - GLYPH_BOX) / 2
-        s = GLYPH_BOX / 100
+    if glyph or glyph_svg:
+        box = REDRAW_BOX if glyph_svg else GLYPH_BOX
+        off = (CANVAS - box) / 2
+        s = box / 100
         parts.append(
             f'<g id="glyph" transform="translate({off} {off}) scale({s})">'
-            f"{GLYPHS[glyph]}</g>")
+            f"{glyph_svg or GLYPHS[glyph]}</g>")
     parts.append("</defs>")
     parts.append(f'<path d="{TILE}" fill="url(#g)"/>')
     parts.append('<g clip-path="url(#tile)">')
-    if glyph:
+    if glyph or glyph_svg:
         # Flat long shadow: stepped copies of the same vector glyph,
         # diagonal down-right, clipped to the tile. No blur filter.
         for i in range(1, 15):
@@ -98,7 +109,7 @@ def tile_svg(c1, c2, glyph=None, highlight=True):
             '<ellipse cx="256" cy="40" rx="330" ry="170" fill="#FFFFFF" opacity="0.16"/>'
             f'<path d="{TILE}" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.28"/>')
     parts.append("</g>")
-    if glyph:
+    if glyph or glyph_svg:
         parts.append('<g color="#FFFFFF"><use href="#glyph"/></g>')
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
@@ -142,6 +153,21 @@ def esc(s):
 def main():
     data = json.load(open(os.path.join(ROOT, "tools/apps.json")))
     apps = data["apps"]
+    by_drawable = {a["drawable"]: a for a in apps}
+    for drawable, (name, colors, pkgs) in PRIORITY_META.items():
+        if drawable in by_drawable:
+            by_drawable[drawable]["colors"] = list(colors)
+            for pkg in pkgs:
+                if pkg not in by_drawable[drawable]["packages"]:
+                    by_drawable[drawable]["packages"].append(pkg)
+        else:
+            apps.append({"drawable": drawable, "name": name,
+                         "colors": list(colors), "glyph": "grid",
+                         "packages": pkgs, "category": "Prioritas",
+                         "source": "redraw-wave-unverified-package"})
+    # Only redrawn icons are mapped; the rest fall through to masking of
+    # the original icon instead of showing a confusing generic glyph.
+    mapped = [a for a in apps if a["drawable"] in REDRAW]
     src_dir = os.path.join(ROOT, "icons-src")
     png_dir = os.path.join(ROOT, "app/src/main/res/drawable-nodpi")
     os.makedirs(src_dir, exist_ok=True)
@@ -149,7 +175,8 @@ def main():
 
     total = 0
     for app in apps:
-        svg = tile_svg(app["colors"][0], app["colors"][1], app["glyph"])
+        svg = tile_svg(app["colors"][0], app["colors"][1], app["glyph"],
+                       glyph_svg=REDRAW.get(app["drawable"]))
         open(os.path.join(src_dir, app["drawable"] + ".svg"), "w").write(svg)
         render_png(svg, os.path.join(png_dir, app["drawable"] + ".png"))
         total += os.path.getsize(os.path.join(png_dir, app["drawable"] + ".png"))
@@ -175,7 +202,7 @@ def main():
         lines.append(f'    <iconback img="{b}"/>')
     lines.append('    <iconmask img="iconmask"/>')
     lines.append('    <iconupon img="iconupon"/>')
-    for app in apps:
+    for app in mapped:
         for pkg in app["packages"]:
             # Activity class is unverified in wave 1. Two entries per package:
             # the conventional ComponentInfo form for ADW/Nova/Lawnchair, and
@@ -183,8 +210,9 @@ def main():
             # package-level key (its lookup falls back component -> package,
             # proven in IconPackManager.java). The plain entry is what makes
             # the mapping work today without inventing an activity.
+            comp = ACTIVITY.get(pkg, f"{pkg}/{pkg}.MainActivity")
             lines.append(
-                f'    <item component="ComponentInfo{{{pkg}/{pkg}.MainActivity}}" '
+                f'    <item component="ComponentInfo{{{comp}}}" '
                 f'drawable="{app["drawable"]}"/>')
             lines.append(
                 f'    <item component="{pkg}" drawable="{app["drawable"]}"/>')
@@ -196,7 +224,7 @@ def main():
 
     # drawable.xml — categorized catalog for pickers/dashboard.
     cats = {}
-    for app in apps:
+    for app in mapped:
         cats.setdefault(app["category"], []).append(app)
     dlines = ['<?xml version="1.0" encoding="utf-8"?>', "<resources>"]
     for cat in sorted(cats):
@@ -216,12 +244,12 @@ def main():
         open(p, "w").write(content)
 
     with open(os.path.join(ROOT, "app/src/main/assets/icons.txt"), "w") as f:
-        for app in apps:
+        for app in mapped:
             f.write(f'{app["drawable"]}\t{app["name"]}\t{app["category"]}\n')
 
     print(f"{len(apps)} icons, PNG total {total} bytes, "
           f"avg {total // len(apps)} bytes/icon at {CANVAS}x{CANVAS}")
-    contact_sheet(apps, png_dir)
+    contact_sheet(mapped, png_dir)
 
 
 def contact_sheet(apps, png_dir):
