@@ -5,7 +5,8 @@
 - SVG master without the uniform viewBox 0 0 512 512
 - PNG output not exactly 512x512, or missing for a mapped drawable
 - appfilter drawable that does not exist as PNG
-- AndroidManifest declaring any uses-permission
+- AndroidManifest declaring any uses-permission beyond the in-app
+  update pair (INTERNET + REQUEST_INSTALL_PACKAGES, since v1.2.0)
 Run: python3 tools/audit_icons.py   (needs Pillow for PNG size check)
 """
 import json
@@ -67,8 +68,16 @@ def main():
                 errors.append(f"appfilter img {name} has no PNG")
 
     manifest = os.path.join(ROOT, "app/src/main/AndroidManifest.xml")
-    if os.path.exists(manifest) and "uses-permission" in open(manifest).read():
-        errors.append("AndroidManifest declares uses-permission (pack must have none)")
+    if os.path.exists(manifest):
+        declared = set(re.findall(
+            r'<uses-permission[^>]*android:name="([^"]+)"',
+            open(manifest).read()))
+        allowed = {"android.permission.INTERNET",
+                   "android.permission.REQUEST_INSTALL_PACKAGES"}
+        if declared != allowed:
+            errors.append(
+                f"AndroidManifest permissions {sorted(declared)} != "
+                f"in-app-update allowlist {sorted(allowed)}")
 
     if errors:
         print("AUDIT FAILED")
@@ -76,7 +85,8 @@ def main():
             print(" -", e)
         return 1
     print(f"AUDIT OK: {len(svgs)} SVG masters pure vector, "
-          f"{len(data['apps'])} icons 512x512, no permissions")
+          f"{len(data['apps'])} icons 512x512, "
+          f"permissions = in-app update only")
     return 0
 
 

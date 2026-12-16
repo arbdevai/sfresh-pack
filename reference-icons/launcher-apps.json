@@ -1,0 +1,422 @@
+[
+ {
+  "package": "com.android.contacts",
+  "activity": "com.android.contacts.activities.PeopleActivity",
+  "component": "com.android.contacts/com.android.contacts.activities.PeopleActivity",
+  "label": "Kontak"
+ },
+ {
+  "package": "com.android.deskclock",
+  "activity": "com.android.deskclock.DeskClock",
+  "component": "com.android.deskclock/com.android.deskclock.DeskClock",
+  "label": "Jam"
+ },
+ {
+  "package": "com.android.dialer",
+  "activity": "com.android.dialer.main.impl.MainActivity",
+  "component": "com.android.dialer/com.android.dialer.main.impl.MainActivity",
+  "label": "Telepon"
+ },
+ {
+  "package": "com.android.messaging",
+  "activity": "com.android.messaging.ui.conversationlist.ConversationListActivity",
+  "component": "com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity",
+  "label": "Perpesanan"
+ },
+ {
+  "package": "com.android.settings",
+  "activity": "com.android.settings.Settings",
+  "component": "com.android.settings/com.android.settings.Settings",
+  "label": "Setelan"
+ },
+ {
+  "package": "com.android.vending",
+  "activity": "com.android.vending.AssetBrowserActivity",
+  "component": "com.android.vending/com.android.vending.AssetBrowserActivity",
+  "label": "Google Play Store"
+ },
+ {
+  "package": "me.fukia.yaoyoro.aperture",
+  "activity": "org.lineageos.aperture.CameraLauncher",
+  "component": "me.fukia.yaoyoro.aperture/org.lineageos.aperture.CameraLauncher",
+  "label": "Kamera"
+ },
+ {
+  "package": "me.fukia.yaoyoro.glimpse",
+  "activity": "org.lineageos.glimpse.MainActivity",
+  "component": "me.fukia.yaoyoro.glimpse/org.lineageos.glimpse.MainActivity",
+  "label": "Galeri"
+ },
+ {
+  "package": "me.fukia.yaoyoro.recorder",
+  "activity": "org.lineageos.recorder.RecorderActivity",
+  "component": "me.fukia.yaoyoro.recorder/org.lineageos.recorder.RecorderActivity",
+  "label": "Perekam"
+ },
+ {
+  "package": "org.akanework.gramophone",
+  "activity": "org.akanework.gramophone.ui.MainActivity",
+  "component": "org.akanework.gramophone/org.akanework.gramophone.ui.MainActivity",
+  "label": "Gramophone"
+ },
+ {
+  "package": "org.lineageos.etar",
+  "activity": "com.android.calendar.AllInOneActivity",
+  "component": "org.lineageos.etar/com.android.calendar.AllInOneActivity",
+  "label": "Kalender"
+ },
+ {
+  "package": "com.android.chrome",
+  "activity": "com.google.android.apps.chrome.Main",
+  "component": "com.android.chrome/com.google.android.apps.chrome.Main",
+  "label": "Chrome"
+ },
+ {
+  "package": "com.brave.browser",
+  "activity": "com.google.android.apps.chrome.Main",
+  "component": "com.brave.browser/com.google.android.apps.chrome.Main",
+  "label": "Brave"
+ },
+ {
+  "package": "com.google.android.apps.maps",
+  "activity": "com.google.android.maps.MapsActivity",
+  "component": "com.google.android.apps.maps/com.google.android.maps.MapsActivity",
+  "label": "Maps"
+ },
+ {
+  "package": "com.google.android.apps.messaging",
+  "activity": "com.google.android.apps.messaging.ui.ConversationListActivity",
+  "component": "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity",
+  "label": "Message"
+ },
+ {
+  "package": "com.google.android.apps.photos",
+  "activity": "com.google.android.apps.photos.home.HomeActivity",
+  "component": "com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity",
+  "label": "Foto"
+ },
+ {
+  "package": "com.google.android.calendar",
+  "activity": "com.android.calendar.AllInOneActivity",
+  "component": "com.google.android.calendar/com.android.calendar.AllInOneActivity",
+  "label": "Kalender"
+ },
+ {
+  "package": "com.google.android.gm",
+  "activity": "com.google.android.gm.ConversationListActivityGmail",
+  "component": "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail",
+  "label": "Gmail"
+ },
+ {
+  "package": "com.pinterest",
+  "activity": "com.pinterest.activity.PinterestActivity",
+  "component": "com.pinterest/com.pinterest.activity.PinterestActivity",
+  "label": "Pinterest"
+ },
+ {
+  "package": "com.roblox.client",
+  "activity": "com.roblox.client.startup.LauncherAliasMain",
+  "component": "com.roblox.client/com.roblox.client.startup.LauncherAliasMain",
+  "label": "Roblox"
+ },
+ {
+  "package": "com.wmods.wppenhacer",
+  "activity": "com.wmods.wppenhacer.activities.MainActivity",
+  "component": "com.wmods.wppenhacer/com.wmods.wppenhacer.activities.MainActivity",
+  "label": "Wa Enhancer"
+ },
+ {
+  "package": "io.github.a13e300.ksuwebui",
+  "activity": "io.github.a13e300.ksuwebui.MainActivity",
+  "component": "io.github.a13e300.ksuwebui/io.github.a13e300.ksuwebui.MainActivity",
+  "label": "KsuWebUI"
+ },
+ {
+  "package": "org.swiftapps.swiftbackup",
+  "activity": "org.swiftapps.swiftbackup.intro.IntroActivity",
+  "component": "org.swiftapps.swiftbackup/org.swiftapps.swiftbackup.intro.IntroActivity",
+  "label": "Swift Backup"
+ },
+ {
+  "package": "org.zwanoo.android.speedtest",
+  "activity": "com.ookla.mobile4.screens.main.MainActivity",
+  "component": "org.zwanoo.android.speedtest/com.ookla.mobile4.screens.main.MainActivity",
+  "label": "Speedtest"
+ },
+ {
+  "package": "com.android.calculator2",
+  "activity": "com.android.calculator2.Calculator",
+  "component": "com.android.calculator2/com.android.calculator2.Calculator",
+  "label": "Kalkulator"
+ },
+ {
+  "package": "com.android.documentsui",
+  "activity": "com.android.documentsui.LauncherActivity",
+  "component": "com.android.documentsui/com.android.documentsui.LauncherActivity",
+  "label": "File"
+ },
+ {
+  "package": "com.android.fmradio",
+  "activity": "com.android.fmradio.FmMainActivity",
+  "component": "com.android.fmradio/com.android.fmradio.FmMainActivity",
+  "label": "Radio FM"
+ },
+ {
+  "package": "com.android.stk",
+  "activity": "com.android.stk.StkMain",
+  "component": "com.android.stk/com.android.stk.StkMain",
+  "label": "SIM Toolkit"
+ },
+ {
+  "package": "tipz.viola",
+  "activity": "tipz.viola.LauncherActivity",
+  "component": "tipz.viola/tipz.viola.LauncherActivity",
+  "label": "Viola Next"
+ },
+ {
+  "package": "bin.mt.plus",
+  "activity": "bin.mt.plus.MainLightIcon",
+  "component": "bin.mt.plus/bin.mt.plus.MainLightIcon",
+  "label": "Manajer MT"
+ },
+ {
+  "package": "com.alphainventor.filemanager",
+  "activity": "com.alphainventor.filemanager.activity.MainActivity",
+  "component": "com.alphainventor.filemanager/com.alphainventor.filemanager.activity.MainActivity",
+  "label": "File Manager +"
+ },
+ {
+  "package": "com.alquran.pro",
+  "activity": "com.alquran.pro.MainActivity",
+  "component": "com.alquran.pro/com.alquran.pro.MainActivity",
+  "label": "Al-Qur'an Pro"
+ },
+ {
+  "package": "com.apkmirror.helper.prod",
+  "activity": "com.apkmirror.presentation.MainActivity",
+  "component": "com.apkmirror.helper.prod/com.apkmirror.presentation.MainActivity",
+  "label": "APKMirror Installer (beta)"
+ },
+ {
+  "package": "com.arbdev.devbox",
+  "activity": "com.arbdev.devbox.MainActivity",
+  "component": "com.arbdev.devbox/com.arbdev.devbox.MainActivity",
+  "label": "DevBox (Root)"
+ },
+ {
+  "package": "com.arbdev.sapay",
+  "activity": "com.arbdev.sapay.MainActivity",
+  "component": "com.arbdev.sapay/com.arbdev.sapay.MainActivity",
+  "label": "SaPay"
+ },
+ {
+  "package": "com.arbdevai.devmcp",
+  "activity": "com.arbdevai.devmcp.MainActivity",
+  "component": "com.arbdevai.devmcp/com.arbdevai.devmcp.MainActivity",
+  "label": "DevMCP"
+ },
+ {
+  "package": "com.arbdevai.drxtool",
+  "activity": "com.arbdevai.drxtool.MainActivity",
+  "component": "com.arbdevai.drxtool/com.arbdevai.drxtool.MainActivity",
+  "label": "DrxTool"
+ },
+ {
+  "package": "com.arbdevai.sfreshpack",
+  "activity": "com.arbdevai.sfreshpack.MainActivity",
+  "component": "com.arbdevai.sfreshpack/com.arbdevai.sfreshpack.MainActivity",
+  "label": "S Fresh Pack"
+ },
+ {
+  "package": "com.arbdevai.sstiker",
+  "activity": "com.arbdevai.sstiker.MainActivity",
+  "component": "com.arbdevai.sstiker/com.arbdevai.sstiker.MainActivity",
+  "label": "Sstiker"
+ },
+ {
+  "package": "com.arbdevai.webclone.gecko",
+  "activity": "com.arbdevai.webclone.MainActivity",
+  "component": "com.arbdevai.webclone.gecko/com.arbdevai.webclone.MainActivity",
+  "label": "Sclone Gecko"
+ },
+ {
+  "package": "com.discord",
+  "activity": "com.discord.main.MainDefault",
+  "component": "com.discord/com.discord.main.MainDefault",
+  "label": "Discord"
+ },
+ {
+  "package": "com.facebook.aura",
+  "activity": "com.facebook.aura.main.AuraMainActivity",
+  "component": "com.facebook.aura/com.facebook.aura.main.AuraMainActivity",
+  "label": "Muse"
+ },
+ {
+  "package": "com.facebook.lite",
+  "activity": "com.facebook.lite.MainActivity",
+  "component": "com.facebook.lite/com.facebook.lite.MainActivity",
+  "label": "Lite"
+ },
+ {
+  "package": "com.fengiiley.frlegends",
+  "activity": "com.unity3d.player.UnityPlayerActivity",
+  "component": "com.fengiiley.frlegends/com.unity3d.player.UnityPlayerActivity",
+  "label": "FR Legends"
+ },
+ {
+  "package": "com.gojek.gopay",
+  "activity": "com.gojek.gopay.MainActivity",
+  "component": "com.gojek.gopay/com.gojek.gopay.MainActivity",
+  "label": "GoPay"
+ },
+ {
+  "package": "com.google.android.apps.authenticator2",
+  "activity": "com.google.android.apps.authenticator2.main.MainActivity",
+  "component": "com.google.android.apps.authenticator2/com.google.android.apps.authenticator2.main.MainActivity",
+  "label": "Authenticator"
+ },
+ {
+  "package": "com.google.android.apps.bard",
+  "activity": "com.google.android.apps.bard.shellapp.BardEntryPointActivity",
+  "component": "com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity",
+  "label": "Gemini"
+ },
+ {
+  "package": "com.google.android.apps.credentialmanager",
+  "activity": "com.google.android.apps.credentialmanager.launcher.LauncherActivity",
+  "component": "com.google.android.apps.credentialmanager/com.google.android.apps.credentialmanager.launcher.LauncherActivity",
+  "label": "Sandi"
+ },
+ {
+  "package": "com.google.android.apps.googleassistant",
+  "activity": "com.google.android.apps.googleassistant.AssistantActivity",
+  "component": "com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity",
+  "label": "Asisten"
+ },
+ {
+  "package": "com.google.android.apps.labs.whisk",
+  "activity": "com.google.android.apps.labs.whisk.MainActivity",
+  "component": "com.google.android.apps.labs.whisk/com.google.android.apps.labs.whisk.MainActivity",
+  "label": "Flow"
+ },
+ {
+  "package": "com.google.android.apps.nbu.files",
+  "activity": "com.google.android.apps.nbu.files.home.HomeActivity",
+  "component": "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity",
+  "label": "Files by Google"
+ },
+ {
+  "package": "com.google.android.googlequicksearchbox",
+  "activity": "com.google.android.googlequicksearchbox.SearchActivity",
+  "component": "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity",
+  "label": "Google"
+ },
+ {
+  "package": "com.icon.pln123",
+  "activity": "com.icon.pln123.MainActivity",
+  "component": "com.icon.pln123/com.icon.pln123.MainActivity",
+  "label": "PLN Mobile"
+ },
+ {
+  "package": "com.lemon.lvoverseas",
+  "activity": "com.vega.main.MainActivity",
+  "component": "com.lemon.lvoverseas/com.vega.main.MainActivity",
+  "label": "CapCut"
+ },
+ {
+  "package": "com.mobile.legends",
+  "activity": "com.moba.unityplugin.MobaGameMainActivityWithExtractor",
+  "component": "com.mobile.legends/com.moba.unityplugin.MobaGameMainActivityWithExtractor",
+  "label": "Mobile Legends: Bang Bang"
+ },
+ {
+  "package": "com.openai.chatgpt",
+  "activity": "com.openai.chatgpt.MainActivity",
+  "component": "com.openai.chatgpt/com.openai.chatgpt.MainActivity",
+  "label": "ChatGPT"
+ },
+ {
+  "package": "com.pawxy.browser",
+  "activity": "com.pawxy.browser.core.Browser$A",
+  "component": "com.pawxy.browser/com.pawxy.browser.core.Browser$A",
+  "label": "Pawxy"
+ },
+ {
+  "package": "com.pure.indosat.care",
+  "activity": "com.digitral.modules.splash.SplashActivity",
+  "component": "com.pure.indosat.care/com.digitral.modules.splash.SplashActivity",
+  "label": "myIM3"
+ },
+ {
+  "package": "com.reveny.nativecheck",
+  "activity": "com.reveny.nativecheck.ui.activity.MainActivity",
+  "component": "com.reveny.nativecheck/com.reveny.nativecheck.ui.activity.MainActivity",
+  "label": "Native Detector"
+ },
+ {
+  "package": "com.sahalos.hpmonitor",
+  "activity": "com.sahalos.hpmonitor.MainActivity",
+  "component": "com.sahalos.hpmonitor/com.sahalos.hpmonitor.MainActivity",
+  "label": "HP Monitor"
+ },
+ {
+  "package": "com.sahalos.sboard",
+  "activity": "com.sahalos.sboard.MainActivity",
+  "component": "com.sahalos.sboard/com.sahalos.sboard.MainActivity",
+  "label": "Sboard"
+ },
+ {
+  "package": "com.shopee.id",
+  "activity": "com.shopee.app.biz.home.ui.home.HomeActivity",
+  "component": "com.shopee.id/com.shopee.app.biz.home.ui.home.HomeActivity",
+  "label": "Shopee"
+ },
+ {
+  "package": "com.whatsapp",
+  "activity": "com.whatsapp.Main",
+  "component": "com.whatsapp/com.whatsapp.Main",
+  "label": "WhatsApp"
+ },
+ {
+  "package": "com.zhiliaoapp.musically",
+  "activity": "com.windukk.mod.icon.default",
+  "component": "com.zhiliaoapp.musically/com.windukk.mod.icon.default",
+  "label": "TikTok"
+ },
+ {
+  "package": "flar2.devcheck",
+  "activity": "flar2.devcheck.SplashActivity",
+  "component": "flar2.devcheck/flar2.devcheck.SplashActivity",
+  "label": "DevCheck"
+ },
+ {
+  "package": "io.github.vvb2060.magisk",
+  "activity": "com.topjohnwu.magisk.ui.MainActivity",
+  "component": "io.github.vvb2060.magisk/com.topjohnwu.magisk.ui.MainActivity",
+  "label": "Alpha"
+ },
+ {
+  "package": "org.chromium.webapk.a64a66186e5ed52e0_v2",
+  "activity": "org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity",
+  "component": "org.chromium.webapk.a64a66186e5ed52e0_v2/org.chromium.webapk.shell_apk.h2o.H2OOpaqueMainActivity",
+  "label": "VirusTotal"
+ },
+ {
+  "package": "org.frknkrc44.hma_oss",
+  "activity": "org.frknkrc44.hma_oss.MainActivityLauncher",
+  "component": "org.frknkrc44.hma_oss/org.frknkrc44.hma_oss.MainActivityLauncher",
+  "label": "HMA-OSS"
+ },
+ {
+  "package": "org.lsposed.corepatch",
+  "activity": "org.lsposed.corepatch.LauncherAlias",
+  "component": "org.lsposed.corepatch/org.lsposed.corepatch.LauncherAlias",
+  "label": "Patch Inti N"
+ },
+ {
+  "package": "org.telegram.group",
+  "activity": "org.telegram.messenger.DefaultIcon",
+  "component": "org.telegram.group/org.telegram.messenger.DefaultIcon",
+  "label": "Turrit"
+ }
+]

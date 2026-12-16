@@ -2,8 +2,10 @@
 
 Icon pack Android: tile squircle gradasi warna jenuh + glyph putih tebal +
 bayangan panjang diagonal + highlight glossy. Fokus aplikasi Indonesia.
-**Tanpa izin apa pun** — tidak ada INTERNET, tidak ada boot receiver,
-tidak ada billing. APK kecil (<6 MB) dibanding pack ribuan ikon.
+Izin hanya dua, khusus update dari dalam aplikasi (sejak v1.2.0):
+INTERNET untuk cek/unduh rilis terbaru dan izin install untuk
+memasangnya. Tidak ada boot receiver, tidak ada billing, tidak ada
+pelacakan. APK kecil (<6 MB) dibanding pack ribuan ikon.
 
 ![Contact sheet redraw](docs/contact-sheet-redraw.png)
 
@@ -21,9 +23,22 @@ tidak ada billing. APK kecil (<6 MB) dibanding pack ribuan ikon.
    mendukungnya, termasuk SLauncher v0.5.11+. Ikon terpetakan adalah tile
    jadi dan tidak dimasking ulang.
 
-Update: pack sengaja tanpa izin INTERNET, jadi tombol cek update membuka
-halaman Releases di browser. Unduh APK terbaru dan pasang di atas versi
-lama (signing key sama untuk semua rilis pack ini).
+Update: sejak v1.2.0 pack punya **in-app update** — buka aplikasi pack,
+update dicek otomatis (maksimal 6 jam sekali) atau manual lewat tombol
+"Cek update", lalu unduh dengan progres, verifikasi package + versi +
+tanda tangan, dan pasang langsung dari dashboard. Sekali saja Android
+akan meminta izin "pasang aplikasi tidak dikenal" untuk pack ini.
+Versi sebelum 1.2.0 belum punya fitur ini, jadi pasang v1.2.0 manual
+terakhir kali dari Releases; setelah itu update berikutnya dari dalam
+aplikasi. Signing key sama untuk semua rilis pack ini.
+
+## v1.2.0 — in-app update
+
+Cek GitHub Releases `arbdevai/sfresh-pack`, unduh asset
+`SFreshPack-v*.apk` dengan progres persen (bisa dibatalkan), verifikasi
+nama package, versionCode lebih baru, dan sertifikat tanda tangan sama
+persis dengan yang terpasang sebelum install lewat PackageInstaller.
+Ikon, mapping, dan masking tidak berubah dari v1.1.0.
 
 ## v1.1.0 — 68 ikon gambar ulang mirip logo
 
@@ -74,7 +89,7 @@ Tambah aplikasi gambar ulang:
    daftar preview, dan contact sheet. Jangan edit file hasil generate.
 3. `python3 tools/audit_icons.py` — gagal bila ada master non-vektor,
    PNG bukan 512x512, drawable appfilter hilang, atau manifest
-   meminta izin.
+   meminta izin di luar pasangan update (INTERNET + install).
 4. Glyph digambar sendiri sebagai path vektor (kotak 0..100, stroke
    tebal seragam) mengikuti bentuk logo aplikasi agar dikenali. Jangan
    menyalin file logo/artwork pack lain; ikon asli perangkat hanya acuan

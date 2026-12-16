@@ -22,14 +22,18 @@ jobs:
           distribution: temurin
           java-version: 17
       - uses: gradle/actions/setup-gradle@v4
-      - name: Audit icon masters (pure vector, no permissions)
+      - name: Audit icon masters (pure vector, update-only permissions)
         run: |
           pip install -q pillow
           if [ -d icons-src ]; then python3 tools/audit_icons.py; else echo "icons not generated yet"; fi
-          if grep -r "uses-permission" app/src/main/AndroidManifest.xml; then
-            echo "FAIL: pack must declare no permissions"; exit 1
+          # Since v1.2.0 the pack declares exactly the in-app-update pair;
+          # anything else fails. (audit_icons.py enforces the same list.)
+          PERMS=$(grep -o 'android.permission.[A-Z_]*' app/src/main/AndroidManifest.xml | sort -u)
+          EXPECTED=$(printf 'android.permission.INTERNET\nandroid.permission.REQUEST_INSTALL_PACKAGES')
+          if [ "$PERMS" != "$EXPECTED" ]; then
+            echo "FAIL: unexpected permissions:"; echo "$PERMS"; exit 1
           fi
-          echo "no uses-permission OK"
+          echo "permissions = in-app update only OK"
       - name: Read version
         run: |
           VERSION=$(grep -oP 'versionName "\K[^"]+' app/build.gradle)
@@ -65,8 +69,8 @@ jobs:
           name: SFreshPack-v${{ env.VERSION }}
           path: artifacts/*.apk
       # One GitHub Release per version; asset replaced on re-runs.
-      # The pack itself has no INTERNET permission: its update button
-      # opens this Releases page in the browser.
+      # Since v1.2.0 the pack updates in-app from these Releases
+      # (check -> download -> verify signature -> install).
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -77,7 +81,9 @@ jobs:
 
           $(git log -1 --pretty=%s)
 
-          Terapkan: SLauncher Pengaturan -> Tampilan -> Paket ikon -> S Fresh Pack."
+          Terapkan: SLauncher Pengaturan -> Tampilan -> Paket ikon -> S Fresh Pack.
+
+          Update: sejak v1.2.0 pack bisa cek, unduh, dan pasang update langsung dari dalam aplikasi (dashboard -> Cek update)."
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$APK" --clobber
             gh release edit "$TAG" --title "S Fresh Pack ${TAG}" --notes "$NOTES"

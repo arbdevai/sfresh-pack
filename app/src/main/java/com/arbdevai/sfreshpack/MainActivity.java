@@ -8,6 +8,7 @@ import android.graphics.Color;
 import android.graphics.Typeface;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.Settings;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
@@ -16,6 +17,7 @@ import android.widget.Button;
 import android.widget.GridView;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
 import android.widget.Toast;
 
@@ -26,10 +28,12 @@ import java.util.List;
 
 /**
  * S Fresh Pack dashboard: preview grid, apply, update, about.
- * No permissions: applying opens SLauncher settings (there is no public
- * apply intent; the user picks the pack there), update opens the GitHub
- * Releases page in the browser instead of fetching in-app, so the pack
- * needs no INTERNET permission.
+ * Applying opens SLauncher settings (there is no public apply intent;
+ * the user picks the pack there). Update is in-app since v1.2.0
+ * ({@link InAppUpdater}: check GitHub Releases, download, verify,
+ * install) — that is the pack's only use of its two permissions,
+ * INTERNET and REQUEST_INSTALL_PACKAGES. The Releases page link stays
+ * as a manual fallback.
  */
 public class MainActivity extends Activity {
 
@@ -41,6 +45,14 @@ public class MainActivity extends Activity {
     private static final int ACCENT = Color.rgb(34, 197, 94);
 
     private final List<String[]> icons = new ArrayList<>(); // drawable, name, category
+
+    private InAppUpdater updater;
+    private TextView updateStatus;
+    private ProgressBar updateProgress;
+    private Button checkButton;
+    private Button actionButton;
+    /** True only while the user is in install-permission settings. */
+    private boolean awaitingInstallPermission;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -56,7 +68,7 @@ public class MainActivity extends Activity {
         TextView title = text("S Fresh Pack", 26, TEXT, true);
         root.addView(title);
         root.addView(text(icons.size() + " ikon gelombang 1 • squircle gradasi jenuh, "
-                + "glyph putih tebal, bayangan panjang • tanpa izin apa pun",
+                + "glyph putih tebal, bayangan panjang",
                 13, MUTED, false));
 
         Button apply = button("Terapkan ke SLauncher");
@@ -66,13 +78,38 @@ public class MainActivity extends Activity {
                 + "→ S Fresh Pack. (SLauncher tidak punya intent terapkan publik, "
                 + "jadi pack tidak bisa memasang dirinya sendiri.)", 12, MUTED, false));
 
-        Button update = button("Cek update (GitHub Releases)");
-        update.setOnClickListener(v -> openReleases());
-        root.addView(update, margins(12, 6));
-        root.addView(text("Pack ini sengaja tanpa izin INTERNET, jadi cek update "
-                + "membuka halaman Releases di browser. Unduh APK terbaru dari sana "
-                + "dan pasang di atas versi ini (tanda tangan sama). Versi terpasang: "
-                + versionName(), 12, MUTED, false));
+        updater = InAppUpdater.get(this);
+
+        LinearLayout updateRow = new LinearLayout(this);
+        updateRow.setOrientation(LinearLayout.HORIZONTAL);
+        checkButton = button("Cek update");
+        checkButton.setOnClickListener(v -> updater.check(true));
+        updateRow.addView(checkButton, new LinearLayout.LayoutParams(
+                0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+        actionButton = button("");
+        actionButton.setOnClickListener(v -> onUpdateAction());
+        LinearLayout.LayoutParams actionLp = new LinearLayout.LayoutParams(
+                0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f);
+        actionLp.leftMargin = dp(8);
+        updateRow.addView(actionButton, actionLp);
+        root.addView(updateRow, margins(12, 6));
+
+        updateProgress = new ProgressBar(this, null,
+                android.R.attr.progressBarStyleHorizontal);
+        updateProgress.setMax(100);
+        updateProgress.setVisibility(View.GONE);
+        root.addView(updateProgress, margins(0, 6));
+
+        updateStatus = text("", 12, MUTED, false);
+        root.addView(updateStatus);
+        root.addView(text("Update dicek, diunduh, dan dipasang langsung dari "
+                + "sini (GitHub Releases arbdevai/sfresh-pack); izin internet "
+                + "dan install hanya dipakai untuk itu. Versi terpasang: "
+                + versionName() + ".", 12, MUTED, false));
+        TextView releasesLink = text("Atau buka halaman Releases di browser",
+                12, ACCENT, false);
+        releasesLink.setOnClickListener(v -> openReleases());
+        root.addView(releasesLink, margins(4, 0));
 
         GridView grid = new GridView(this);
         grid.setNumColumns(4);
@@ -91,6 +128,138 @@ public class MainActivity extends Activity {
                 12, MUTED, false));
 
         setContentView(root);
+
+        updater.setListener(this::renderUpdate);
+        renderUpdate();
+        updater.check(false); // automatic, throttled inside
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (updater == null) {
+            return;
+        }
+        renderUpdate();
+        // Returning from the install-permission settings with a verified
+        // update waiting: continue straight to installing. Gated on the
+        // flag so resuming after a cancelled install confirmation does
+        // not relaunch it in a loop.
+        if (awaitingInstallPermission) {
+            awaitingInstallPermission = false;
+            if (updater.state() == InAppUpdater.State.READY_TO_INSTALL
+                    && getPackageManager().canRequestPackageInstalls()) {
+                updater.install();
+            }
+        }
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (updater != null) {
+            updater.setListener(null);
+        }
+        super.onDestroy();
+    }
+
+    private void onUpdateAction() {
+        switch (updater.state()) {
+            case AVAILABLE:
+                updater.downloadAndVerify();
+                break;
+            case DOWNLOADING:
+                updater.cancelDownload();
+                break;
+            case READY_TO_INSTALL:
+                if (getPackageManager().canRequestPackageInstalls()) {
+                    updater.install();
+                } else {
+                    requestInstallPermission();
+                }
+                break;
+            default:
+                break;
+        }
+    }
+
+    private void requestInstallPermission() {
+        awaitingInstallPermission = true;
+        Toast.makeText(this,
+                "Izinkan S Fresh Pack memasang update, lalu kembali ke sini "
+                        + "— pemasangan lanjut otomatis.",
+                Toast.LENGTH_LONG).show();
+        try {
+            startActivity(new Intent(
+                    Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES,
+                    Uri.parse("package:" + getPackageName())));
+        } catch (Exception e) {
+            Toast.makeText(this,
+                    "Buka Pengaturan → Aplikasi → S Fresh Pack → "
+                            + "Pasang aplikasi tidak dikenal → Izinkan.",
+                    Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private void renderUpdate() {
+        if (updater == null || updateStatus == null) {
+            return;
+        }
+        InAppUpdater.State state = updater.state();
+        String version = updater.availableVersion();
+        updateStatus.setText(updater.statusMessage());
+
+        boolean busy = state == InAppUpdater.State.CHECKING
+                || state == InAppUpdater.State.DOWNLOADING
+                || state == InAppUpdater.State.VERIFYING
+                || state == InAppUpdater.State.INSTALLING;
+        checkButton.setEnabled(!busy);
+        checkButton.setText(state == InAppUpdater.State.CHECKING
+                ? "Mengecek…" : "Cek update");
+
+        switch (state) {
+            case AVAILABLE:
+                actionButton.setVisibility(View.VISIBLE);
+                actionButton.setEnabled(true);
+                actionButton.setText("Unduh & pasang v" + version);
+                break;
+            case DOWNLOADING:
+                actionButton.setVisibility(View.VISIBLE);
+                actionButton.setEnabled(true);
+                actionButton.setText("Batalkan unduhan");
+                break;
+            case VERIFYING:
+                actionButton.setVisibility(View.VISIBLE);
+                actionButton.setEnabled(false);
+                actionButton.setText("Memverifikasi…");
+                break;
+            case READY_TO_INSTALL:
+                actionButton.setVisibility(View.VISIBLE);
+                actionButton.setEnabled(true);
+                actionButton.setText(getPackageManager()
+                        .canRequestPackageInstalls()
+                        ? "Pasang update v" + version
+                        : "Beri izin install lalu pasang");
+                break;
+            case INSTALLING:
+                actionButton.setVisibility(View.VISIBLE);
+                actionButton.setEnabled(false);
+                actionButton.setText("Memasang…");
+                break;
+            default:
+                actionButton.setVisibility(View.GONE);
+                break;
+        }
+
+        if (state == InAppUpdater.State.DOWNLOADING) {
+            updateProgress.setVisibility(View.VISIBLE);
+            int percent = updater.progressPercent();
+            updateProgress.setIndeterminate(percent < 0);
+            if (percent >= 0) {
+                updateProgress.setProgress(percent);
+            }
+        } else {
+            updateProgress.setVisibility(View.GONE);
+        }
     }
 
     private void applyToSLauncher() {

@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- S Fresh Pack: icon pack with NO permissions at all (no INTERNET, no
-     boot receiver, nothing). Update check opens the GitHub Releases page
-     in the browser instead of fetching in-app, so the pack stays
-     permission-free. Discovery intent-filters are the standard ones
-     launchers query: ADW, GO, Anddoes/Apex, Nova, Lawnchair. -->
+<!-- S Fresh Pack: icon pack whose only permissions serve in-app update
+     (since v1.2.0): INTERNET to check/download from GitHub Releases and
+     REQUEST_INSTALL_PACKAGES to install the verified update. No boot
+     receiver, no other permissions. Discovery intent-filters are the
+     standard ones launchers query: ADW, GO, Anddoes/Apex, Nova,
+     Lawnchair. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <application
         android:label="@string/app_name"
@@ -59,5 +63,15 @@
                 <category android:name="ch.deletescape.lawnchair.PICK_ICON" />
             </intent-filter>
         </activity>
+
+        <!-- PackageInstaller result for in-app update; not exported,
+             only our own PendingIntent reaches it. -->
+        <receiver
+            android:name=".InstallReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.arbdevai.sfreshpack.INSTALL_RESULT" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>
