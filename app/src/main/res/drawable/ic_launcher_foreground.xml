@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon foreground: chat glyph, same geometry as icons-src/whatsapp.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group android:translateX="140" android:translateY="140"
+        android:scaleX="2.32" android:scaleY="2.32">
+        <path
+            android:pathData="M20,18 L80,18 C86,18 88,22 88,28 L88,62 C88,68 86,72 80,72 L44,72 L24,88 L24,72 L20,72 C14,72 12,68 12,62 L12,28 C12,22 14,18 20,18 Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="10.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:fillColor="#00000000"/>
+        <path android:pathData="M32,40 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" android:fillColor="#FFFFFF"/>
+        <path android:pathData="M50,40 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" android:fillColor="#FFFFFF"/>
+        <path android:pathData="M68,40 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" android:fillColor="#FFFFFF"/>
+    </group>
+</vector>

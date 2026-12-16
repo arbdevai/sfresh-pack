@@ -1,0 +1,2523 @@
+{
+ "version": 1,
+ "apps": [
+  {
+   "drawable": "phone",
+   "name": "Telepon",
+   "packages": [
+    "com.android.dialer",
+    "com.google.android.dialer"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "phone",
+   "colors": [
+    "#22C55E",
+    "#15803D"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "messages",
+   "name": "Pesan",
+   "packages": [
+    "com.google.android.apps.messaging",
+    "com.android.messaging"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "chat",
+   "colors": [
+    "#3B82F6",
+    "#1D4ED8"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "camera",
+   "name": "Kamera",
+   "packages": [
+    "com.android.camera2",
+    "org.lineageos.aperture",
+    "com.google.android.GoogleCamera"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "camera",
+   "colors": [
+    "#64748B",
+    "#1E293B"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "gallery",
+   "name": "Galeri",
+   "packages": [
+    "com.google.android.apps.photos",
+    "com.android.gallery3d"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "image",
+   "colors": [
+    "#F59E0B",
+    "#EF4444"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "clock",
+   "name": "Jam",
+   "packages": [
+    "com.google.android.deskclock",
+    "com.android.deskclock"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "clock",
+   "colors": [
+    "#334155",
+    "#0F172A"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "calendar",
+   "name": "Kalender",
+   "packages": [
+    "com.google.android.calendar",
+    "com.android.calendar"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "calendar",
+   "colors": [
+    "#EF4444",
+    "#B91C1C"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "contacts",
+   "name": "Kontak",
+   "packages": [
+    "com.google.android.contacts",
+    "com.android.contacts"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "user",
+   "colors": [
+    "#0EA5E9",
+    "#0369A1"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "calculator",
+   "name": "Kalkulator",
+   "packages": [
+    "com.google.android.calculator",
+    "com.android.calculator2"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "calc",
+   "colors": [
+    "#F97316",
+    "#C2410C"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "settings",
+   "name": "Pengaturan",
+   "packages": [
+    "com.android.settings"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "gear",
+   "colors": [
+    "#64748B",
+    "#334155"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "files",
+   "name": "File",
+   "packages": [
+    "com.google.android.apps.nbu.files",
+    "com.android.documentsui"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "folder",
+   "colors": [
+    "#F59E0B",
+    "#D97706"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "browser",
+   "name": "Browser",
+   "packages": [
+    "com.android.browser"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "globe",
+   "colors": [
+    "#06B6D4",
+    "#0369A1"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "email",
+   "name": "Email",
+   "packages": [
+    "com.android.email"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "mail",
+   "colors": [
+    "#F43F5E",
+    "#BE123C"
+   ],
+   "category": "Sistem",
+   "package_source": "aosp"
+  },
+  {
+   "drawable": "slauncher",
+   "name": "SLauncher",
+   "packages": [
+    "com.arbdevai.slauncher"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "grid",
+   "colors": [
+    "#8B5CF6",
+    "#6D28D9"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "devmcp",
+   "name": "DevMCP",
+   "packages": [
+    "com.arbdevai.devmcp"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "terminal",
+   "colors": [
+    "#10B981",
+    "#065F46"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "sclone",
+   "name": "Sclone",
+   "packages": [
+    "com.arbdevai.webclone"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "layers",
+   "colors": [
+    "#06B6D4",
+    "#155E75"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "sstiker",
+   "name": "Sstiker",
+   "packages": [
+    "com.arbdevai.sstiker"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "smile",
+   "colors": [
+    "#22C55E",
+    "#16A34A"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "drxtool",
+   "name": "DrxTool",
+   "packages": [
+    "com.arbdevai.drxtool"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wrench",
+   "colors": [
+    "#F97316",
+    "#9A3412"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "nasavoucher",
+   "name": "NASA Voucher",
+   "packages": [
+    "com.arbdevai.nasavoucher"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "ticket",
+   "colors": [
+    "#0EA5E9",
+    "#1E3A8A"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "alquran_pro",
+   "name": "Al-Qur'an Pro",
+   "packages": [
+    "com.alquran.pro"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "book",
+   "colors": [
+    "#059669",
+    "#064E3B"
+   ],
+   "category": "Sistem",
+   "package_source": "local"
+  },
+  {
+   "drawable": "mt_manager",
+   "name": "MT Manager",
+   "packages": [
+    "bin.mt.plus"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "folder",
+   "colors": [
+    "#F59E0B",
+    "#92400E"
+   ],
+   "category": "Sistem",
+   "package_source": "web"
+  },
+  {
+   "drawable": "whatsapp",
+   "name": "WhatsApp",
+   "packages": [
+    "com.whatsapp"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "chat",
+   "colors": [
+    "#25D366",
+    "#128C7E"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "whatsapp_business",
+   "name": "WhatsApp Business",
+   "packages": [
+    "com.whatsapp.w4b"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "briefcase",
+   "colors": [
+    "#00A884",
+    "#075E54"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "telegram",
+   "name": "Telegram",
+   "packages": [
+    "org.telegram.messenger"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "plane",
+   "colors": [
+    "#2AABEE",
+    "#1B7EC2"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "signal",
+   "name": "Signal",
+   "packages": [
+    "org.thoughtcrime.securesms"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "shield",
+   "colors": [
+    "#3A76F0",
+    "#1E40AF"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "messenger",
+   "name": "Messenger",
+   "packages": [
+    "com.facebook.orca"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "chat_plain",
+   "colors": [
+    "#A033FF",
+    "#006AFF"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "line",
+   "name": "LINE",
+   "packages": [
+    "jp.naver.line.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "chat",
+   "colors": [
+    "#06C755",
+    "#04963F"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "instagram",
+   "name": "Instagram",
+   "packages": [
+    "com.instagram.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "camera",
+   "colors": [
+    "#F58529",
+    "#DD2A7B"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "threads",
+   "name": "Threads",
+   "packages": [
+    "com.instagram.barcelona"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "at",
+   "colors": [
+    "#374151",
+    "#030712"
+   ],
+   "category": "Sosial",
+   "package_source": "web"
+  },
+  {
+   "drawable": "facebook",
+   "name": "Facebook",
+   "packages": [
+    "com.facebook.katana"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "users",
+   "colors": [
+    "#1877F2",
+    "#0D4FA3"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "tiktok",
+   "name": "TikTok",
+   "packages": [
+    "com.ss.android.ugc.trill",
+    "com.zhiliaoapp.musically"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "music",
+   "colors": [
+    "#111827",
+    "#000000"
+   ],
+   "category": "Sosial",
+   "package_source": "web"
+  },
+  {
+   "drawable": "x_twitter",
+   "name": "X",
+   "packages": [
+    "com.twitter.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "hash",
+   "colors": [
+    "#1F2937",
+    "#000000"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "snapchat",
+   "name": "Snapchat",
+   "packages": [
+    "com.snapchat.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "ghost",
+   "colors": [
+    "#FACC15",
+    "#EAB308"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "pinterest",
+   "name": "Pinterest",
+   "packages": [
+    "com.pinterest"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "pin",
+   "colors": [
+    "#E60023",
+    "#A3001A"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "reddit",
+   "name": "Reddit",
+   "packages": [
+    "com.reddit.frontpage"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "smile",
+   "colors": [
+    "#FF4500",
+    "#C2410C"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "linkedin",
+   "name": "LinkedIn",
+   "packages": [
+    "com.linkedin.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "briefcase",
+   "colors": [
+    "#0A66C2",
+    "#074A8A"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "discord",
+   "name": "Discord",
+   "packages": [
+    "com.discord"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "gamepad",
+   "colors": [
+    "#5865F2",
+    "#3B45C4"
+   ],
+   "category": "Sosial",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "shopee",
+   "name": "Shopee",
+   "packages": [
+    "com.shopee.id"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bag",
+   "colors": [
+    "#EE4D2D",
+    "#C73A1E"
+   ],
+   "category": "Belanja",
+   "package_source": "web"
+  },
+  {
+   "drawable": "tokopedia",
+   "name": "Tokopedia",
+   "packages": [
+    "com.tokopedia.tkpd"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bag",
+   "colors": [
+    "#42B549",
+    "#2E7D32"
+   ],
+   "category": "Belanja",
+   "package_source": "web"
+  },
+  {
+   "drawable": "lazada",
+   "name": "Lazada",
+   "packages": [
+    "com.lazada.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "cart",
+   "colors": [
+    "#0F146D",
+    "#FF3D8A"
+   ],
+   "category": "Belanja",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "blibli",
+   "name": "Blibli",
+   "packages": [
+    "blibli.mobile.commerce"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "cart",
+   "colors": [
+    "#0095DA",
+    "#0069A6"
+   ],
+   "category": "Belanja",
+   "package_source": "audit"
+  },
+  {
+   "drawable": "bukalapak",
+   "name": "Bukalapak",
+   "packages": [
+    "com.bukalapak.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bag",
+   "colors": [
+    "#E31E52",
+    "#A4133C"
+   ],
+   "category": "Belanja",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "olx",
+   "name": "OLX",
+   "packages": [
+    "com.app.tokobagus.betterb"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "search",
+   "colors": [
+    "#002F34",
+    "#00565E"
+   ],
+   "category": "Belanja",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "gojek",
+   "name": "Gojek",
+   "packages": [
+    "com.gojek.app"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bike",
+   "colors": [
+    "#00AA13",
+    "#007A0E"
+   ],
+   "category": "Transportasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "grab",
+   "name": "Grab",
+   "packages": [
+    "com.grabtaxi.passenger"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "car",
+   "colors": [
+    "#00B14F",
+    "#007A37"
+   ],
+   "category": "Transportasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "indrive",
+   "name": "inDrive",
+   "packages": [
+    "sinet.startup.inDriver"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "car",
+   "colors": [
+    "#A6E22E",
+    "#65A30D"
+   ],
+   "category": "Transportasi",
+   "package_source": "web"
+  },
+  {
+   "drawable": "maxim",
+   "name": "Maxim",
+   "packages": [
+    "com.taxsee.taxsee"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "car",
+   "colors": [
+    "#FACC15",
+    "#CA8A04"
+   ],
+   "category": "Transportasi",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "gopay",
+   "name": "GoPay",
+   "packages": [
+    "com.gojek.gopay"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wallet",
+   "colors": [
+    "#00AED6",
+    "#0077B6"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "dana",
+   "name": "DANA",
+   "packages": [
+    "id.dana"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wallet",
+   "colors": [
+    "#108EE9",
+    "#0B5FA5"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "ovo",
+   "name": "OVO",
+   "packages": [
+    "ovo.id"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wallet",
+   "colors": [
+    "#4C3494",
+    "#2E1F5E"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "linkaja",
+   "name": "LinkAja",
+   "packages": [
+    "com.telkom.mwallet",
+    "com.telkomsel.tcash"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wallet",
+   "colors": [
+    "#E31E52",
+    "#9F1239"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "flip",
+   "name": "Flip",
+   "packages": [
+    "id.flip"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "money",
+   "colors": [
+    "#F97316",
+    "#EA580C"
+   ],
+   "category": "Keuangan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "livin_mandiri",
+   "name": "Livin' by Mandiri",
+   "packages": [
+    "id.bmri.livin"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#003D79",
+    "#00AEEF"
+   ],
+   "category": "Keuangan",
+   "package_source": "audit"
+  },
+  {
+   "drawable": "brimo",
+   "name": "BRImo",
+   "packages": [
+    "id.co.bri.brimo"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#00529C",
+    "#F97316"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "bca_mobile",
+   "name": "BCA mobile",
+   "packages": [
+    "com.bca"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#0060AF",
+    "#003A6B"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "mybca",
+   "name": "myBCA",
+   "packages": [
+    "com.bca.mybca.omni.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#0099D8",
+    "#005B8F"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "jenius",
+   "name": "Jenius",
+   "packages": [
+    "com.btpn.dc"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "card",
+   "colors": [
+    "#00B4DB",
+    "#0083B0"
+   ],
+   "category": "Keuangan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "seabank",
+   "name": "SeaBank",
+   "packages": [
+    "id.co.seabank.digitalbank"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#FF6A00",
+    "#E65100"
+   ],
+   "category": "Keuangan",
+   "package_source": "audit"
+  },
+  {
+   "drawable": "bank_jago",
+   "name": "Bank Jago",
+   "packages": [
+    "com.jago.digitalbanking"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#F5A623",
+    "#E65100"
+   ],
+   "category": "Keuangan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "blu_bca",
+   "name": "blu BCA Digital",
+   "packages": [
+    "com.bcadigital.blu"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "card",
+   "colors": [
+    "#00C2CB",
+    "#00838F"
+   ],
+   "category": "Keuangan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "bsi_mobile",
+   "name": "BSI Mobile",
+   "packages": [
+    "com.bsi.mobile"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bank",
+   "colors": [
+    "#00A39D",
+    "#00695C"
+   ],
+   "category": "Keuangan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "kredivo",
+   "name": "Kredivo",
+   "packages": [
+    "com.finaccel.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "card",
+   "colors": [
+    "#F26522",
+    "#C2410C"
+   ],
+   "category": "Keuangan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "akulaku",
+   "name": "Akulaku",
+   "packages": [
+    "id.akulaku.app"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "percent",
+   "colors": [
+    "#E60012",
+    "#991B1B"
+   ],
+   "category": "Keuangan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "traveloka",
+   "name": "Traveloka",
+   "packages": [
+    "com.traveloka.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "plane",
+   "colors": [
+    "#1BA0E2",
+    "#0B6FA4"
+   ],
+   "category": "Perjalanan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "tiket_com",
+   "name": "tiket.com",
+   "packages": [
+    "com.tiket.gits"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "ticket",
+   "colors": [
+    "#0064D2",
+    "#003E82"
+   ],
+   "category": "Perjalanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "kai_access",
+   "name": "KAI Access",
+   "packages": [
+    "id.kai.kaiaccessmobile"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "train",
+   "colors": [
+    "#F97316",
+    "#1E3A8A"
+   ],
+   "category": "Perjalanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "agoda",
+   "name": "Agoda",
+   "packages": [
+    "com.agoda.mobile.consumer"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "home",
+   "colors": [
+    "#5392F9",
+    "#FF567D"
+   ],
+   "category": "Perjalanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "booking_com",
+   "name": "Booking.com",
+   "packages": [
+    "com.booking"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "home",
+   "colors": [
+    "#003580",
+    "#001E4D"
+   ],
+   "category": "Perjalanan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "airbnb",
+   "name": "Airbnb",
+   "packages": [
+    "com.airbnb.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "home",
+   "colors": [
+    "#FF5A5F",
+    "#E11D48"
+   ],
+   "category": "Perjalanan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "mytelkomsel",
+   "name": "MyTelkomsel",
+   "packages": [
+    "com.telkomsel.telkomselcm"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wifi",
+   "colors": [
+    "#E4002B",
+    "#9F1239"
+   ],
+   "category": "Layanan",
+   "package_source": "audit-name"
+  },
+  {
+   "drawable": "myim3",
+   "name": "myIM3",
+   "packages": [
+    "com.indosat.care"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wifi",
+   "colors": [
+    "#FFD200",
+    "#F59E0B"
+   ],
+   "category": "Layanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "pln_mobile",
+   "name": "PLN Mobile",
+   "packages": [
+    "com.icon.pln123"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bolt",
+   "colors": [
+    "#00AEEF",
+    "#005B8F"
+   ],
+   "category": "Layanan",
+   "package_source": "web"
+  },
+  {
+   "drawable": "mypertamina",
+   "name": "MyPertamina",
+   "packages": [
+    "com.dafturn.mypertamina"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "fire",
+   "colors": [
+    "#E31E24",
+    "#065F46"
+   ],
+   "category": "Layanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "satusehat",
+   "name": "SatuSehat",
+   "packages": [
+    "com.telkom.tracencare"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "heart",
+   "colors": [
+    "#00B4A2",
+    "#00796B"
+   ],
+   "category": "Layanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "mobile_jkn",
+   "name": "Mobile JKN",
+   "packages": [
+    "app.bpjs.mobile"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "shield",
+   "colors": [
+    "#009444",
+    "#005B8F"
+   ],
+   "category": "Layanan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "chrome",
+   "name": "Chrome",
+   "packages": [
+    "com.android.chrome"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "globe",
+   "colors": [
+    "#4285F4",
+    "#34A853"
+   ],
+   "category": "Browser",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "firefox",
+   "name": "Firefox",
+   "packages": [
+    "org.mozilla.firefox"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "globe",
+   "colors": [
+    "#FF7139",
+    "#E22865"
+   ],
+   "category": "Browser",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "brave",
+   "name": "Brave",
+   "packages": [
+    "com.brave.browser"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "shield",
+   "colors": [
+    "#FB542B",
+    "#C2410C"
+   ],
+   "category": "Browser",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "opera",
+   "name": "Opera",
+   "packages": [
+    "com.opera.browser"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "globe",
+   "colors": [
+    "#FF1B2D",
+    "#B91C1C"
+   ],
+   "category": "Browser",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "edge",
+   "name": "Edge",
+   "packages": [
+    "com.microsoft.emmx"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wave",
+   "colors": [
+    "#0C88D4",
+    "#0A5C8F"
+   ],
+   "category": "Browser",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "gmail",
+   "name": "Gmail",
+   "packages": [
+    "com.google.android.gm"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "mail",
+   "colors": [
+    "#EA4335",
+    "#C5221F"
+   ],
+   "category": "Produktivitas",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "outlook",
+   "name": "Outlook",
+   "packages": [
+    "com.microsoft.office.outlook"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "mail",
+   "colors": [
+    "#0078D4",
+    "#004578"
+   ],
+   "category": "Produktivitas",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "maps",
+   "name": "Google Maps",
+   "packages": [
+    "com.google.android.apps.maps"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "pin",
+   "colors": [
+    "#34A853",
+    "#1E7E34"
+   ],
+   "category": "Perjalanan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "waze",
+   "name": "Waze",
+   "packages": [
+    "com.waze"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "pin",
+   "colors": [
+    "#33CCFF",
+    "#0099CC"
+   ],
+   "category": "Perjalanan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "drive",
+   "name": "Google Drive",
+   "packages": [
+    "com.google.android.apps.docs"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "cloud",
+   "colors": [
+    "#34A853",
+    "#FBBC04"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "docs",
+   "name": "Google Docs",
+   "packages": [
+    "com.google.android.apps.docs.editors.docs"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "doc",
+   "colors": [
+    "#4285F4",
+    "#1A56C4"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "sheets",
+   "name": "Google Sheets",
+   "packages": [
+    "com.google.android.apps.docs.editors.sheets"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "chart",
+   "colors": [
+    "#34A853",
+    "#137333"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "slides",
+   "name": "Google Slides",
+   "packages": [
+    "com.google.android.apps.docs.editors.slides"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "layers",
+   "colors": [
+    "#FBBC04",
+    "#F29900"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "keep",
+   "name": "Google Keep",
+   "packages": [
+    "com.google.android.keep"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "pencil",
+   "colors": [
+    "#FBBC04",
+    "#F29900"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "translate",
+   "name": "Google Translate",
+   "packages": [
+    "com.google.android.apps.translate"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "globe",
+   "colors": [
+    "#4285F4",
+    "#1A56C4"
+   ],
+   "category": "Produktivitas",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "play_store",
+   "name": "Play Store",
+   "packages": [
+    "com.android.vending"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "play",
+   "colors": [
+    "#00D2FF",
+    "#00F076"
+   ],
+   "category": "Sistem",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "meet",
+   "name": "Google Meet",
+   "packages": [
+    "com.google.android.apps.meetings"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "video",
+   "colors": [
+    "#00832D",
+    "#005B1F"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "zoom",
+   "name": "Zoom",
+   "packages": [
+    "us.zoom.videomeetings"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "video",
+   "colors": [
+    "#2D8CFF",
+    "#0B5CAB"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "teams",
+   "name": "Microsoft Teams",
+   "packages": [
+    "com.microsoft.teams"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "users",
+   "colors": [
+    "#6264A7",
+    "#3F4180"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "slack",
+   "name": "Slack",
+   "packages": [
+    "com.Slack"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "hash",
+   "colors": [
+    "#611F69",
+    "#3F1045"
+   ],
+   "category": "Komunikasi",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "notion",
+   "name": "Notion",
+   "packages": [
+    "notion.id"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "doc",
+   "colors": [
+    "#374151",
+    "#030712"
+   ],
+   "category": "Produktivitas",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "trello",
+   "name": "Trello",
+   "packages": [
+    "com.trello"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "layers",
+   "colors": [
+    "#0079BF",
+    "#005B8F"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "dropbox",
+   "name": "Dropbox",
+   "packages": [
+    "com.dropbox.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "box",
+   "colors": [
+    "#0061FF",
+    "#0047B3"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "onedrive",
+   "name": "OneDrive",
+   "packages": [
+    "com.microsoft.skydrive"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "cloud",
+   "colors": [
+    "#28A8EA",
+    "#0364B8"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "word",
+   "name": "Word",
+   "packages": [
+    "com.microsoft.office.word"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "doc",
+   "colors": [
+    "#2B579A",
+    "#17365D"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "excel",
+   "name": "Excel",
+   "packages": [
+    "com.microsoft.office.excel"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "chart",
+   "colors": [
+    "#217346",
+    "#0F4C2E"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "powerpoint",
+   "name": "PowerPoint",
+   "packages": [
+    "com.microsoft.office.powerpoint"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "layers",
+   "colors": [
+    "#D24726",
+    "#93331A"
+   ],
+   "category": "Produktivitas",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "youtube",
+   "name": "YouTube",
+   "packages": [
+    "com.google.android.youtube"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "play",
+   "colors": [
+    "#FF0000",
+    "#B91C1C"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "netflix",
+   "name": "Netflix",
+   "packages": [
+    "com.netflix.mediaclient"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "tv",
+   "colors": [
+    "#E50914",
+    "#7F1D1D"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "spotify",
+   "name": "Spotify",
+   "packages": [
+    "com.spotify.music"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "music",
+   "colors": [
+    "#1DB954",
+    "#148A3C"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "vidio",
+   "name": "Vidio",
+   "packages": [
+    "com.vidio.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "play_circle",
+   "colors": [
+    "#E31E24",
+    "#9F1239"
+   ],
+   "category": "Hiburan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "viu",
+   "name": "Viu",
+   "packages": [
+    "com.viu.phone"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "play_circle",
+   "colors": [
+    "#FFBF00",
+    "#F59E0B"
+   ],
+   "category": "Hiburan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "twitch",
+   "name": "Twitch",
+   "packages": [
+    "tv.twitch.android.app"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "tv",
+   "colors": [
+    "#9146FF",
+    "#5B21B6"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "soundcloud",
+   "name": "SoundCloud",
+   "packages": [
+    "com.soundcloud.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wave",
+   "colors": [
+    "#FF5500",
+    "#C2410C"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "shazam",
+   "name": "Shazam",
+   "packages": [
+    "com.shazam.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "music",
+   "colors": [
+    "#0088FF",
+    "#0055CC"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "capcut",
+   "name": "CapCut",
+   "packages": [
+    "com.lemon.lvoverseas"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "scissors",
+   "colors": [
+    "#111827",
+    "#000000"
+   ],
+   "category": "Kreatif",
+   "package_source": "web"
+  },
+  {
+   "drawable": "canva",
+   "name": "Canva",
+   "packages": [
+    "com.canva.editor"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "paint",
+   "colors": [
+    "#00C4CC",
+    "#7D2AE8"
+   ],
+   "category": "Kreatif",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "picsart",
+   "name": "Picsart",
+   "packages": [
+    "com.picsart.studio"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "image",
+   "colors": [
+    "#FF2E93",
+    "#C2185B"
+   ],
+   "category": "Kreatif",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "lightroom",
+   "name": "Lightroom",
+   "packages": [
+    "com.adobe.lrmobile"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "image",
+   "colors": [
+    "#31A8FF",
+    "#001E36"
+   ],
+   "category": "Kreatif",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "snapseed",
+   "name": "Snapseed",
+   "packages": [
+    "com.niksoftware.snapseed"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "leaf",
+   "colors": [
+    "#43A047",
+    "#1B5E20"
+   ],
+   "category": "Kreatif",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "kinemaster",
+   "name": "KineMaster",
+   "packages": [
+    "com.nexstreaming.app.kinemasterfree"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "video",
+   "colors": [
+    "#FF3D5A",
+    "#C2185B"
+   ],
+   "category": "Kreatif",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "alight_motion",
+   "name": "Alight Motion",
+   "packages": [
+    "com.alightcreative.motion"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "wand",
+   "colors": [
+    "#00E5C0",
+    "#009688"
+   ],
+   "category": "Kreatif",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "mobile_legends",
+   "name": "Mobile Legends",
+   "packages": [
+    "com.mobile.legends"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "sword",
+   "colors": [
+    "#1E6FDB",
+    "#0B2A5B"
+   ],
+   "category": "Game",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "roblox",
+   "name": "Roblox",
+   "packages": [
+    "com.roblox.client"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "box",
+   "colors": [
+    "#E2231A",
+    "#7F1D1D"
+   ],
+   "category": "Game",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "free_fire",
+   "name": "Free Fire",
+   "packages": [
+    "com.dts.freefireth"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "fire",
+   "colors": [
+    "#F97316",
+    "#B91C1C"
+   ],
+   "category": "Game",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "pubg_mobile",
+   "name": "PUBG Mobile",
+   "packages": [
+    "com.tencent.ig"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "target",
+   "colors": [
+    "#F2A900",
+    "#92400E"
+   ],
+   "category": "Game",
+   "package_source": "web"
+  },
+  {
+   "drawable": "genshin_impact",
+   "name": "Genshin Impact",
+   "packages": [
+    "com.miHoYo.GenshinImpact"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "sparkle",
+   "colors": [
+    "#4ECDC4",
+    "#2A7FFF"
+   ],
+   "category": "Game",
+   "package_source": "web"
+  },
+  {
+   "drawable": "efootball",
+   "name": "eFootball",
+   "packages": [
+    "jp.konami.pesam"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "ball",
+   "colors": [
+    "#0033A0",
+    "#001E5C"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "cod_mobile",
+   "name": "Call of Duty Mobile",
+   "packages": [
+    "com.activision.callofduty.shooter"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "target",
+   "colors": [
+    "#374151",
+    "#030712"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "wild_rift",
+   "name": "Wild Rift",
+   "packages": [
+    "com.riotgames.league.wildrift"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "gem",
+   "colors": [
+    "#0BC4E2",
+    "#0A3D62"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "clash_of_clans",
+   "name": "Clash of Clans",
+   "packages": [
+    "com.supercell.clashofclans"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "crown",
+   "colors": [
+    "#F5A623",
+    "#D97706"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "clash_royale",
+   "name": "Clash Royale",
+   "packages": [
+    "com.supercell.clashroyale"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "crown",
+   "colors": [
+    "#2A7FFF",
+    "#1D4ED8"
+   ],
+   "category": "Game",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "candy_crush",
+   "name": "Candy Crush",
+   "packages": [
+    "com.king.candycrushsaga"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "gift",
+   "colors": [
+    "#FF5E9C",
+    "#E91E63"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "among_us",
+   "name": "Among Us",
+   "packages": [
+    "com.innersloth.spacemafia"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "ghost",
+   "colors": [
+    "#ED1C24",
+    "#7F1D1D"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "minecraft",
+   "name": "Minecraft",
+   "packages": [
+    "com.mojang.minecraftpe"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "box",
+   "colors": [
+    "#5BBA3A",
+    "#3E7C2A"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "stumble_guys",
+   "name": "Stumble Guys",
+   "packages": [
+    "com.kitkagames.fallbuddies"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "trophy",
+   "colors": [
+    "#FFC107",
+    "#FF6F00"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "eight_ball_pool",
+   "name": "8 Ball Pool",
+   "packages": [
+    "com.miniclip.eightballpool"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "ball",
+   "colors": [
+    "#111827",
+    "#000000"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "ludo_king",
+   "name": "Ludo King",
+   "packages": [
+    "com.ludo.king"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "dice",
+   "colors": [
+    "#E31E24",
+    "#F5A623"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "higgs_domino",
+   "name": "Higgs Domino",
+   "packages": [
+    "com.higgs.domino"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "dice",
+   "colors": [
+    "#7B1FA2",
+    "#4A148C"
+   ],
+   "category": "Game",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "chatgpt",
+   "name": "ChatGPT",
+   "packages": [
+    "com.openai.chatgpt"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "sparkle",
+   "colors": [
+    "#10A37F",
+    "#0B6B54"
+   ],
+   "category": "AI",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "gemini",
+   "name": "Gemini",
+   "packages": [
+    "com.google.android.apps.bard"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "sparkle",
+   "colors": [
+    "#4285F4",
+    "#9B72CB"
+   ],
+   "category": "AI",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "copilot",
+   "name": "Copilot",
+   "packages": [
+    "com.microsoft.copilot"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "sparkle",
+   "colors": [
+    "#FF8A00",
+    "#E91E63"
+   ],
+   "category": "AI",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "perplexity",
+   "name": "Perplexity",
+   "packages": [
+    "ai.perplexity.app.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "search",
+   "colors": [
+    "#20B8CD",
+    "#0E7490"
+   ],
+   "category": "AI",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "duolingo",
+   "name": "Duolingo",
+   "packages": [
+    "com.duolingo"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "grad",
+   "colors": [
+    "#58CC02",
+    "#46A302"
+   ],
+   "category": "Belajar",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "ruangguru",
+   "name": "Ruangguru",
+   "packages": [
+    "com.ruangguru.livestudents"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "grad",
+   "colors": [
+    "#00B4DB",
+    "#0083B0"
+   ],
+   "category": "Belajar",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "halodoc",
+   "name": "Halodoc",
+   "packages": [
+    "com.halodoc.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "stethoscope",
+   "colors": [
+    "#E31E24",
+    "#B91C1C"
+   ],
+   "category": "Kesehatan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "alodokter",
+   "name": "Alodokter",
+   "packages": [
+    "com.alodokter.android"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "pill",
+   "colors": [
+    "#00A8E8",
+    "#0077B6"
+   ],
+   "category": "Kesehatan",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "muslim_pro",
+   "name": "Muslim Pro",
+   "packages": [
+    "com.bitsmedia.android.muslimpro"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "mosque",
+   "colors": [
+    "#00A651",
+    "#006B34"
+   ],
+   "category": "Belajar",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "quran_app",
+   "name": "Quran",
+   "packages": [
+    "com.quran.labs.androidquran"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "book",
+   "colors": [
+    "#8D6E63",
+    "#4E342E"
+   ],
+   "category": "Belajar",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "wattpad",
+   "name": "Wattpad",
+   "packages": [
+    "wp.wattpad"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "book",
+   "colors": [
+    "#FF6122",
+    "#D84315"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "webtoon",
+   "name": "Webtoon",
+   "packages": [
+    "com.naver.linewebtoon"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "book",
+   "colors": [
+    "#00DC64",
+    "#00A84B"
+   ],
+   "category": "Hiburan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "strava",
+   "name": "Strava",
+   "packages": [
+    "com.strava"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "bolt",
+   "colors": [
+    "#FC4C02",
+    "#C2410C"
+   ],
+   "category": "Kesehatan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "samsung_health",
+   "name": "Samsung Health",
+   "packages": [
+    "com.sec.android.app.shealth"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "heart",
+   "colors": [
+    "#00B386",
+    "#007A5C"
+   ],
+   "category": "Kesehatan",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "authenticator",
+   "name": "Authenticator",
+   "packages": [
+    "com.google.android.apps.authenticator2"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "key",
+   "colors": [
+    "#4285F4",
+    "#1A56C4"
+   ],
+   "category": "Alat",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "bitwarden",
+   "name": "Bitwarden",
+   "packages": [
+    "com.x8bit.bitwarden"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "shield",
+   "colors": [
+    "#175DDC",
+    "#0F3D8F"
+   ],
+   "category": "Alat",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "termux",
+   "name": "Termux",
+   "packages": [
+    "com.termux"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "terminal",
+   "colors": [
+    "#111827",
+    "#000000"
+   ],
+   "category": "Alat",
+   "package_source": "flowerpot"
+  },
+  {
+   "drawable": "zarchiver",
+   "name": "ZArchiver",
+   "packages": [
+    "ru.zdevs.zarchiver"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "box",
+   "colors": [
+    "#F5A623",
+    "#92400E"
+   ],
+   "category": "Alat",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "solid_explorer",
+   "name": "Solid Explorer",
+   "packages": [
+    "pl.solidexplorer2"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "folder",
+   "colors": [
+    "#5E35B1",
+    "#311B92"
+   ],
+   "category": "Alat",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "adm",
+   "name": "ADM",
+   "packages": [
+    "com.dv.adm"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "download",
+   "colors": [
+    "#00BCD4",
+    "#00838F"
+   ],
+   "category": "Alat",
+   "package_source": "unverified"
+  },
+  {
+   "drawable": "shareit",
+   "name": "SHAREit",
+   "packages": [
+    "com.lenovo.anyshare.gps"
+   ],
+   "activity": null,
+   "activity_verified": false,
+   "glyph": "share",
+   "colors": [
+    "#1E88E5",
+    "#0D47A1"
+   ],
+   "category": "Alat",
+   "package_source": "flowerpot"
+  }
+ ],
+ "generic": [
+  {
+   "drawable": "phone",
+   "component": ":PHONE"
+  },
+  {
+   "drawable": "messages",
+   "component": ":SMS"
+  },
+  {
+   "drawable": "camera",
+   "component": ":CAMERA"
+  },
+  {
+   "drawable": "browser",
+   "component": ":BROWSER"
+  },
+  {
+   "drawable": "calculator",
+   "component": ":CALCULATOR"
+  },
+  {
+   "drawable": "calendar",
+   "component": ":CALENDAR"
+  },
+  {
+   "drawable": "clock",
+   "component": ":CLOCK"
+  },
+  {
+   "drawable": "contacts",
+   "component": ":CONTACTS"
+  },
+  {
+   "drawable": "email",
+   "component": ":EMAIL"
+  },
+  {
+   "drawable": "gallery",
+   "component": ":GALLERY"
+  }
+ ]
+}
